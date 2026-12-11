@@ -46,10 +46,10 @@ Platform tags (multi-platform projects are counted once per tag):
 | VB6 | 9 |
 | Java | 2 |
 | VB.NET | 2 |
-| Web | 2 |
+| Web | 3 |
 | Python | 2 |
-| PHP | 3 |
-| **Total tags** | **238** |
+| PHP | 4 |
+| **Total tags** | **240** |
 
 ➡️ **[Browse the full catalog](https://pyhoon.github.io/CodeHub/)** — filter by type or platform, or search by name and description. The same data is available in [`source/projects.json`](source/projects.json).
 
