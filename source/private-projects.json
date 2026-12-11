@@ -43,8 +43,8 @@
     "platforms": ["B4X"],
     "description": "A simple inventory and thermal receipt printer mobile app.",
     "repoUrl": "https://play.google.com/store/apps/details?id=com.puterise.minipos",
-    "forumUrl": "",
-    "cta": "Visit Site",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/minipos-simple-receipt-printer.170184/",
+    "cta": "Visit Store",
     "private": true
   },
   {
@@ -212,7 +212,7 @@
     "description": "DahChop Server.",
     "repoUrl": "https://play.google.com/store/apps/details?id=com.puterise.dahchop",
     "forumUrl": "https://www.b4x.com/android/forum/threads/dahchop-loyalty-points-app.171282/",
-    "cta": "Visit Site",
+    "cta": "Visit Store",
     "private": true
   },
   {
@@ -224,7 +224,7 @@
     "description": "Classic Loyalty Program.",
     "repoUrl": "https://play.google.com/store/apps/details?id=com.puterise.dahchop",
     "forumUrl": "https://www.b4x.com/android/forum/threads/dahchop-loyalty-points-app.171282/",
-    "cta": "Visit Site",
+    "cta": "Visit Store",
     "private": true
   },
   {
@@ -308,9 +308,21 @@
     "description": "Vibe Code Puzzle mobile game.",
     "repoUrl": "https://play.google.com/store/apps/details?id=com.puterise.colorflood",
     "forumUrl": "https://www.b4x.com/android/forum/threads/color-flood.170579/",
-    "cta": "Visit Site",
+    "cta": "Visit Store",
     "private": true
   },
+  {
+    "name": "StockMate",
+    "category": "Apps & Examples",
+    "tier": "Experimental",
+    "price": "Internal use",
+    "platforms": ["B4A"],
+    "description": "Vibe Code Inventory Control app.",
+    "repoUrl": "https://play.google.com/store/apps/details?id=com.puterise.stockmate",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/do-you-vibe-code-and-publish-to-play-store.169509/",
+    "cta": "Visit Store",
+    "private": true
+  },  
   {
     "name": "aui-b4x",
     "category": "Libraries & Components",
@@ -343,6 +355,18 @@
     "platforms": ["B4X"],
     "description": "A simple inventory and thermal receipt printer mobile app.",
     "repoUrl": "https://play.google.com/store/apps/details?id=com.puterise.minipos",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/minipos-simple-receipt-printer.170184/",
+    "cta": "Visit Store",
+    "private": true
+  },
+  {
+    "name": "MBXX-Check",
+    "category": "Freelance",
+    "tier": "Proprietary",
+    "price": "Internal use",
+    "platforms": ["B4A"],
+    "description": "Troubleshoot District Council Enforcement App.",
+    "repoUrl": "",
     "forumUrl": "",
     "cta": "Visit Site",
     "private": true
@@ -353,7 +377,7 @@
     "tier": "Experimental",
     "price": "Commercial",
     "platforms": ["B4X"],
-    "description": "BillPlz Demo Client.",
+    "description": "BillPlz Payment Gateway Demo Client.",
     "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/billplz-demo.170091/",
     "cta": "Visit Site",
@@ -365,7 +389,7 @@
     "tier": "Experimental",
     "price": "Commercial",
     "platforms": ["B4X"],
-    "description": "BillPlz Demo Server.",
+    "description": "BillPlz Payment Gateway Demo Server.",
     "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/billplz-demo.170091/",
     "cta": "Visit Site",
@@ -453,6 +477,18 @@
     "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/fcm-web-api-server.166382/",
     "cta": "Visit Site",
+    "private": true
+  },
+  {
+    "name": "keepmynotes",
+    "category": "Apps & Examples",
+    "tier": "Proprietary",
+    "price": "Internal use",
+    "platforms": ["B4J"],
+    "description": "Keep My Notes web app and API.",
+    "repoUrl": "https://play.google.com/store/apps/details?id=my.computerise.keepmynotes",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/keep-my-notes.58085/",
+    "cta": "Visit Store",
     "private": true
   }  
 ]
