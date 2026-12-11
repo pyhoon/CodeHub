@@ -22,5 +22,41 @@
     "forumUrl": "",
     "cta": "Get Starter Kit",
     "private": true
+  },
+  {
+    "name": "mydonepos-appliance",
+    "category": "Tools & Utilities",
+    "tier": "Commercial",
+    "price": "Commercial",
+    "platforms": ["CLI"],
+    "description": "A lightweight, reproducible, multi-architecture Debian-based appliance platform that turns old POS terminals, desktops, mini PCs, laptops, and ARM boards into dedicated MyDonePOS terminals.",
+    "repoUrl": "https://mydonepos.com",
+    "forumUrl": "",
+    "cta": "Visit Site",
+    "private": true
+  },
+  {
+    "name": "minipos-b4x",
+    "category": "Starter Kits & Commercial",
+    "tier": "Commercial",
+    "price": "Commercial",
+    "platforms": ["B4X"],
+    "description": "A simple inventory and thermal receipt printer mobile app.",
+    "repoUrl": "https://play.google.com/store/apps/details?id=com.puterise.minipos",
+    "forumUrl": "",
+    "cta": "Visit Site",
+    "private": true
+  },
+  {
+    "name": "LanyardMCP",
+    "category": "Frameworks & Servers",
+    "tier": "Commercial",
+    "price": "Commercial",
+    "platforms": ["B4J"],
+    "description": "A test MCP server build from Lanyard template.",
+    "repoUrl": "https://github.com/pyhoon/pakai-lanyard",
+    "forumUrl": "",
+    "cta": "Visit Site",
+    "private": true
   }
 ]
