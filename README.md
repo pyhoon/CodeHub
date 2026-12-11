@@ -2,13 +2,13 @@
 
 # 📦 CodeHub
 
-**Central catalog of B4X libraries, full-stack frameworks, UI components, and starter kits by [Poon Yip Hoon (Aeric)](https://github.com).**
+**Central catalog of B4X libraries, full-stack frameworks, UI components, and starter kits by [Poon Yip Hoon (Aeric)](https://github.com/pyhoon).**
 
-[![B4X](https://shields.io)](https://b4x.com)
-[![GitHub Followers](https://shields.io)](https://github.com)
-[![Ko-fi](https://shields.io)](https://ko-fi.com)
+[![B4X](https://img.shields.io/badge/B4X-B4A%20%7C%20B4i%20%7C%20B4J-2563EB)](https://www.b4x.com)
+[![Live Site](https://img.shields.io/badge/live-pyhoon.github.io%2FCodeHub-2EA44F)](https://pyhoon.github.io/CodeHub/)
+[![GitHub Followers](https://img.shields.io/github/followers/pyhoon?label=Follow&style=social)](https://github.com/pyhoon)
 
-[Frameworks & Servers](#-frameworks--servers) • [Database & ORM](#-database--orm) • [UI, Charts & Reporting](#-ui-charts--reporting) • [Starter Kits & Commercial](#-starter-kits--commercial)
+[Live catalog](https://pyhoon.github.io/CodeHub/) • [Frameworks & Servers](#-frameworks--servers) • [Database & ORM](#-database--orm) • [UI, Charts & Reporting](#-ui-charts--reporting) • [Starter Kits & Commercial](#-starter-kits--commercial)
 
 </div>
 
@@ -18,8 +18,8 @@
 
 | Project | Description | Platforms | License | Links |
 | :--- | :--- | :---: | :---: | :--- |
-| **[pakai-server-b4j](https://github.com)** | Full-stack web development framework and Web API server built on B4J (BATH stack ready). | `B4J` | Open Source | [Repo](https://github.com) |
-| **[MiniHTML3](https://github.com)** | Lightweight HTML builder and templating helper for B4X web projects. | `B4X` | Open Source | [Repo](https://github.com) |
+| **[pakai-server-b4j](https://github.com/pyhoon/pakai-server-b4j)** | Full-stack web development framework and Web API server built on B4J (BATH stack ready). | `B4J` | Open Source | [Repo](https://github.com/pyhoon/pakai-server-b4j) • [Forum](https://www.b4x.com/android/forum/threads/project-template-web-pakai-server-v6.169224/) |
+| **[MiniHTML3](https://github.com/pyhoon/MiniHTML3)** | Lightweight fluent HTML builder and templating helper for B4J, B4A, and B4i. | `B4X` | Open Source | [Repo](https://github.com/pyhoon/MiniHTML3) • [Forum](https://www.b4x.com/android/forum/threads/b4x-minihtml3.171326/) |
 
 ---
 
@@ -27,7 +27,7 @@
 
 | Project | Description | Platforms | License | Links |
 | :--- | :--- | :---: | :---: | :--- |
-| **[MiniORMUtils-B4X](https://github.com)** | Mini object–relational mapping (ORM) library for creating DB schemas and running SQL queries on SQLite, MariaDB, and MySQL. | `B4A` `B4i` `B4J` | Open Source | [Repo](https://github.com) |
+| **[MiniORMUtils-B4X](https://github.com/pyhoon/MiniORMUtils-B4X)** | Mini object–relational mapping (ORM) library for creating DB schemas and running SQL queries on SQLite, MariaDB, and MySQL. | `B4A` `B4i` `B4J` | Open Source | [Repo](https://github.com/pyhoon/MiniORMUtils-B4X) • [Forum](https://www.b4x.com/android/forum/threads/b4x-sql-miniormutils.166030/) |
 
 ---
 
@@ -35,9 +35,9 @@
 
 | Project | Description | Platforms | License | Links |
 | :--- | :--- | :---: | :---: | :--- |
-| **[B4XFlexibleDialog](https://github.com)** | Customizable, cross-platform preferences and settings UI dialog for B4X apps. | `B4A` `B4i` `B4J` | Open Source | [Repo](https://github.com) |
-| **[Charta](https://github.com)** | Cross-platform charting and data visualization library for B4X. | `B4A` `B4i` `B4J` | Open Source | [Repo](https://github.com) |
-| **[Repot](https://github.com)** | Lightweight reporting and document generation tool for B4X applications. | `B4A` `B4i` `B4J` | Open Source | [Repo](https://github.com) |
+| **[B4XFlexibleDialog](https://github.com/pyhoon/B4XFlexibleDialog)** | Customizable, cross-platform preferences and settings dialog for B4J and B4A applications. | `B4A` `B4J` | Open Source | [Repo](https://github.com/pyhoon/B4XFlexibleDialog) • [Forum](https://www.b4x.com/android/forum/threads/b4xflexibledialog-a-customizable-cross-platform-preferences-and-settings-ui-for-b4x.172294/) |
+| **[Charta](https://github.com/pyhoon/Charta)** | Headless charting library for B4X that renders deterministic PNG or SVG charts on B4J and B4A. | `B4A` `B4J` | Open Source | [Repo](https://github.com/pyhoon/Charta) • [Docs](https://pyhoon.github.io/Charta/) • [Forum](https://www.b4x.com/android/forum/threads/b4x-chart-library.172788/) |
+| **[Repot](https://github.com/pyhoon/Repot)** | Cross-platform reporting and document-generation engine for B4X with HTML and office exports. | `B4A` `B4J` | Open Source | [Repo](https://github.com/pyhoon/Repot) • [Forum](https://www.b4x.com/android/forum/threads/b4x-report-engine.172472/) |
 
 ---
 
@@ -45,10 +45,10 @@
 
 | Project | Description | Platforms | Tier | Links |
 | :--- | :--- | :---: | :---: | :--- |
-| **[ChocoBun](https://github.com)** | Offline-first inventory sync starter kit and template powered by MiniORMUtils & Pakai Server. | `B4A` `B4J` | Starter Kit | [Repo](https://github.com) |
-| **[lhdn-einvoice-api-client-b4x](https://github.com)** | LHDN Malaysia MyInvois e-Invoice API client implementation across mobile and desktop. | `B4A` `B4i` `B4J` | Open Source / Reference | [Repo](https://github.com) |
-| **[register-user-b4a](https://github.com)** | Complete Android user authentication template (Register, Login, View Members, Password Reset). | `B4A` | Open Source | [Repo](https://github.com) |
-| **[MyDonePOS](https://mydonepos.com)** | Point-of-Sale (POS) software solution built with B4X. | `B4A` `B4J` | Commercial | [Website](https://mydonepos.com) |
+| **[ChocoBun](https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/)** | Local-first Kanban board for B4J with SQLite storage, a reusable .b4xlib, and a desktop starter project. | `B4J` | Starter Kit | [Details](https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/) |
+| **[lhdn-einvoice-api-client-b4x](https://github.com/pyhoon/lhdn-einvoice-api-client-b4x)** | LHDN Malaysia MyInvois e-Invoice API client implementation across mobile and desktop. | `B4A` `B4i` `B4J` | Open Source / Reference | [Repo](https://github.com/pyhoon/lhdn-einvoice-api-client-b4x) • [Forum](https://www.b4x.com/android/forum/threads/b4x-malaysian-e-invoice-api-client.162649/) |
+| **[register-user-b4a](https://github.com/pyhoon/register-user-b4a)** | Complete Android user authentication template (Register, Login, View Members, Password Reset). | `B4A` | Open Source | [Repo](https://github.com/pyhoon/register-user-b4a) |
+| **[MyDonePOS](https://mydonepos.com)** | Point-of-Sale (POS) software for Windows and Linux built with B4X. | `B4J` | Commercial | [Website](https://mydonepos.com) |
 
 ---
 
@@ -56,7 +56,7 @@
 
 | Resource | Description | Links |
 | :--- | :--- | :--- |
-| **[B4X-Documentation-Chinese](https://github.com)** | B4X 语言手册 (简体) — Simplified Chinese documentation for B4X developers. | [Repo](https://github.com) |
+| **[B4X-Documentation-Chinese](https://github.com/pyhoon/B4X-Documentation-Chinese)** | B4X 语言手册 (简体) — Simplified Chinese documentation for B4X developers. | [Repo](https://github.com/pyhoon/B4X-Documentation-Chinese) • [Forum](https://www.b4x.com/android/forum/threads/b4x-%E4%B8%AD%E6%96%87%E6%8C%87%E5%8D%97%E6%9B%B4%E6%96%B0-b4x-guides-in-chinese-updates.134934/) |
 
 ---
 
@@ -65,6 +65,8 @@
 If any of these libraries or starter kits save you development time, consider sponsoring future updates:
 
 * 🌐 **Website:** [mydonepos.com](https://mydonepos.com)
-* 📺 **YouTube:** [@aeric80](https://youtube.com)
-* 💼 **LinkedIn:** [in/aeric80](https://linkedin.com)
-* ☕ **Ko-fi:** [Support on Ko-fi](https://ko-fi.com)
+* 💻 **GitHub:** [github.com/pyhoon](https://github.com/pyhoon)
+* 📺 **YouTube:** [@aeric80](https://www.youtube.com/@aeric80)
+* 💼 **LinkedIn:** [in/aeric80](https://www.linkedin.com/in/aeric80)
+* ☕ **Ko-fi:** [ko-fi.com/aeric80](https://ko-fi.com/aeric80)
+* 💳 **PayPal:** [paypal.me/aeric80](https://paypal.me/aeric80)

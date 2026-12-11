@@ -5,10 +5,11 @@
 Publish the CodeHub catalog as a static website, automatically, every time the
 site source on `main` changes.
 
-* Repository: <https://github.com/pyhoon/CodeHub>
+* Repository: <https://github.com/pyhoon/CodeHub> (public)
 * Site entry point: `source/index.html`
 * Catalog data: `source/projects.json`
-* Expected URL: <https://pyhoon.github.io/CodeHub/>
+* Live URL: <https://pyhoon.github.io/CodeHub/>
+* Status: deployed and verified on 2026-12-11
 
 ## Current state
 
@@ -17,8 +18,8 @@ site source on `main` changes.
 | Static site source | `source/index.html` + `source/projects.json` |
 | Build step required | None (vanilla HTML/CSS/JS, CDN assets) |
 | Package manager / bundler | None |
-| CI/CD | None yet |
-| Existing deployment config | None |
+| CI/CD | GitHub Actions (`.github/workflows/deploy-pages.yml`) |
+| Existing deployment config | GitHub Pages, source = GitHub Actions |
 
 Because there is no build step, deployment is just "publish the `source/`
 folder". GitHub Pages can serve that folder directly.
@@ -59,7 +60,7 @@ Permissions are least-privilege (`contents: read`, `pages: write`,
 `id-token: write`), and the `pages` concurrency group serializes deployments so
 two pushes cannot race.
 
-## One-time setup (repository owner)
+## One-time setup (completed)
 
 In GitHub: **Settings → Pages → Build and deployment → Source = GitHub Actions**.
 No token or secret is needed; the workflow uses the short-lived `GITHUB_TOKEN`.
@@ -67,24 +68,21 @@ No token or secret is needed; the workflow uses the short-lived `GITHUB_TOKEN`.
 Optionally, protect the `github-pages` environment (Settings → Environments) or
 require a review before deployment.
 
-## First deployment
+## Deployment history
 
-```powershell
-git add .github scripts docs source
-git commit -m "Add GitHub Pages deployment pipeline"
-git push origin main
-```
-
-Then watch **Actions → Deploy to GitHub Pages**. The deployment URL is shown in
-the run summary and in the `github-pages` environment.
+The initial deployment ran from commit `c9eedf9` and completed successfully
+([run #48725665534](https://github.com/pyhoon/CodeHub/actions/runs/48725665534)).
+Subsequent pushes to `main` that touch `source/**` redeploy automatically.
 
 ## Verification checklist
 
-- [ ] Workflow run is green.
-- [ ] <https://pyhoon.github.io/CodeHub/> loads the header, filters, and project cards.
-- [ ] `/CodeHub/projects.json` returns the catalog JSON (no 404).
-- [ ] Category pills, platform filter, and search all work.
-- [ ] Project links use `https://` and open in a new tab.
+- [x] Workflow run is green.
+- [x] <https://pyhoon.github.io/CodeHub/> loads the header, filters, and project cards.
+- [x] `/CodeHub/projects.json` returns the catalog JSON (no 404).
+- [x] Category pills, platform filter, and search all work.
+- [x] Project links use `https://` and open in a new tab.
+- [x] All catalog, forum, documentation, and support links resolve (LinkedIn
+  blocks bot requests with HTTP 999 but the profile URL is correct).
 
 Local preview without deploying:
 
@@ -101,18 +99,23 @@ npx --yes serve -l 8080
 * Emergency: Settings → Pages → switch Source back to **Deploy from a branch**
   if the Actions pipeline is broken.
 
-## Known issue fixed alongside this plan
+## Fixes applied alongside this plan
 
-`source/index.html` pointed at placeholder CDN URLs
-(`https://tailwindcss.com`, `https://jsdelivr.net`), which would not load
-Tailwind or Alpine and would leave the deployed page unstyled and non-interactive.
-They now point at `https://cdn.tailwindcss.com` and the Alpine.js jsDelivr CDN.
+* `source/index.html` pointed at placeholder CDN URLs
+  (`https://tailwindcss.com`, `https://jsdelivr.net`), which would not load
+  Tailwind or Alpine and would leave the deployed page unstyled and non-interactive.
+  They now point at `https://cdn.tailwindcss.com` and the Alpine.js jsDelivr CDN.
+* The catalog and README used bare placeholder links (`https://github.com`,
+  `https://ko-fi.com`, `https://shields.io`). They now point at the real
+  repositories, B4X forum threads, documentation site, and support pages.
+* Platform tags and descriptions were corrected against each project's current
+  documentation (for example Charta and Repot support B4J and B4A, while
+  ChocoBun and MyDonePOS are B4J-only).
 
 ## Future improvements
 
 1. Pin CDN versions for reproducible rendering, or vendor assets into `source/`.
 2. Add a custom domain (`CNAME`) if the site moves off `github.io`.
 3. Pre-render project cards at build time for SEO and no-JS support.
-4. Add link checking / Lighthouse CI once there is a build job to attach it to.
-5. Replace placeholder `https://github.com` links in `projects.json` with real
-   repository URLs before announcing the site.
+4. Add scheduled link checking / Lighthouse CI in a separate workflow.
+5. Add screenshots or project logos to the catalog cards.

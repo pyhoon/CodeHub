@@ -12,6 +12,30 @@ const allowedCategories = new Set([
 ]);
 const allowedPlatforms = new Set(["B4A", "B4i", "B4J", "B4X"]);
 const requiredStringFields = ["name", "category", "description", "repoUrl", "cta"];
+const placeholderHosts = new Set([
+  "github.com",
+  "www.github.com",
+  "ko-fi.com",
+  "www.ko-fi.com",
+  "shields.io",
+  "www.shields.io",
+  "b4x.com",
+  "www.b4x.com",
+]);
+
+const isBarePlaceholder = (value) => {
+  try {
+    const url = new URL(value);
+    return (
+      placeholderHosts.has(url.hostname.toLowerCase()) &&
+      (url.pathname === "" || url.pathname === "/") &&
+      !url.search &&
+      !url.hash
+    );
+  } catch {
+    return false;
+  }
+};
 
 const errors = [];
 const fail = (message) => errors.push(message);
@@ -75,10 +99,16 @@ projects.forEach((project, index) => {
 
   if (typeof project.repoUrl === "string" && !/^https:\/\//i.test(project.repoUrl)) {
     fail(`${label}: "repoUrl" must start with https://.`);
+  } else if (typeof project.repoUrl === "string" && isBarePlaceholder(project.repoUrl)) {
+    fail(`${label}: "repoUrl" points to a placeholder (${project.repoUrl}); use the real project or product URL.`);
   }
 
-  if (project.forumUrl && typeof project.forumUrl === "string" && !/^https:\/\//i.test(project.forumUrl)) {
-    fail(`${label}: "forumUrl" must be empty or start with https://.`);
+  if (project.forumUrl && typeof project.forumUrl === "string") {
+    if (!/^https:\/\//i.test(project.forumUrl)) {
+      fail(`${label}: "forumUrl" must be empty or start with https://.`);
+    } else if (isBarePlaceholder(project.forumUrl)) {
+      fail(`${label}: "forumUrl" points to a placeholder (${project.forumUrl}).`);
+    }
   }
 });
 

@@ -6,8 +6,8 @@
     "price": "Free",
     "platforms": ["B4J"],
     "description": "Full-stack web development framework and Web API server built on B4J (BATH stack ready).",
-    "repoUrl": "https://github.com",
-    "forumUrl": "",
+    "repoUrl": "https://github.com/pyhoon/pakai-server-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-web-pakai-server-v6.169224/",
     "cta": "View Repo"
   },
   {
@@ -16,9 +16,9 @@
     "tier": "Open Source",
     "price": "Free",
     "platforms": ["B4X"],
-    "description": "Lightweight HTML builder and templating helper for B4X web projects.",
-    "repoUrl": "https://github.com",
-    "forumUrl": "",
+    "description": "Lightweight fluent HTML builder and templating helper for B4J, B4A, and B4i.",
+    "repoUrl": "https://github.com/pyhoon/MiniHTML3",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-minihtml3.171326/",
     "cta": "View Repo"
   },
   {
@@ -27,9 +27,9 @@
     "tier": "Open Source",
     "price": "Free",
     "platforms": ["B4A", "B4i", "B4J"],
-    "description": "Mini object–relational mapping (ORM) library for creating DB schemas and SQL queries on SQLite, MariaDB, and MySQL.",
-    "repoUrl": "https://github.com",
-    "forumUrl": "",
+    "description": "Mini object–relational mapping (ORM) library for creating DB schemas and running SQL queries on SQLite, MariaDB, and MySQL.",
+    "repoUrl": "https://github.com/pyhoon/MiniORMUtils-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-sql-miniormutils.166030/",
     "cta": "View Repo"
   },
   {
@@ -37,10 +37,10 @@
     "category": "UI & Reporting",
     "tier": "Open Source",
     "price": "Free",
-    "platforms": ["B4A", "B4i", "B4J"],
-    "description": "Customizable, cross-platform preferences and settings UI dialog for B4X applications.",
-    "repoUrl": "https://github.com",
-    "forumUrl": "",
+    "platforms": ["B4A", "B4J"],
+    "description": "Customizable, cross-platform preferences and settings dialog for B4J and B4A applications.",
+    "repoUrl": "https://github.com/pyhoon/B4XFlexibleDialog",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4xflexibledialog-a-customizable-cross-platform-preferences-and-settings-ui-for-b4x.172294/",
     "cta": "View Repo"
   },
   {
@@ -48,10 +48,10 @@
     "category": "UI & Reporting",
     "tier": "Open Source",
     "price": "Free",
-    "platforms": ["B4A", "B4i", "B4J"],
-    "description": "Cross-platform charting and data visualization library for B4X.",
-    "repoUrl": "https://github.com",
-    "forumUrl": "",
+    "platforms": ["B4A", "B4J"],
+    "description": "Headless charting library for B4X that renders deterministic PNG or SVG charts on B4J and B4A.",
+    "repoUrl": "https://github.com/pyhoon/Charta",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-chart-library.172788/",
     "cta": "View Repo"
   },
   {
@@ -59,20 +59,20 @@
     "category": "UI & Reporting",
     "tier": "Open Source",
     "price": "Free",
-    "platforms": ["B4A", "B4i", "B4J"],
-    "description": "Lightweight reporting and document generation tool for B4X applications.",
-    "repoUrl": "https://github.com",
-    "forumUrl": "",
+    "platforms": ["B4A", "B4J"],
+    "description": "Cross-platform reporting and document-generation engine for B4X with HTML and office exports.",
+    "repoUrl": "https://github.com/pyhoon/Repot",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-report-engine.172472/",
     "cta": "View Repo"
   },
   {
     "name": "ChocoBun",
     "category": "Starter Kits & Commercial",
     "tier": "Starter Kit",
-    "price": "$10",
-    "platforms": ["B4A", "B4J"],
-    "description": "Offline-first inventory sync starter kit and template powered by MiniORMUtils & Pakai Server.",
-    "repoUrl": "https://github.com",
+    "price": "$15",
+    "platforms": ["B4J"],
+    "description": "Local-first Kanban board for B4J with SQLite storage, a reusable .b4xlib, and a desktop starter project.",
+    "repoUrl": "https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/",
     "forumUrl": "",
     "cta": "Get Starter Kit"
   },
@@ -83,8 +83,8 @@
     "price": "Free",
     "platforms": ["B4A", "B4i", "B4J"],
     "description": "LHDN Malaysia MyInvois e-Invoice API client implementation across mobile and desktop.",
-    "repoUrl": "https://github.com",
-    "forumUrl": "",
+    "repoUrl": "https://github.com/pyhoon/lhdn-einvoice-api-client-b4x",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-malaysian-e-invoice-api-client.162649/",
     "cta": "View Repo"
   },
   {
@@ -94,7 +94,7 @@
     "price": "Free",
     "platforms": ["B4A"],
     "description": "Complete Android user authentication template (Register, Login, View Members, Password Reset).",
-    "repoUrl": "https://github.com",
+    "repoUrl": "https://github.com/pyhoon/register-user-b4a",
     "forumUrl": "",
     "cta": "View Repo"
   },
@@ -103,8 +103,8 @@
     "category": "Starter Kits & Commercial",
     "tier": "Commercial",
     "price": "Commercial",
-    "platforms": ["B4A", "B4J"],
-    "description": "Point-of-Sale (POS) software solution built with B4X.",
+    "platforms": ["B4J"],
+    "description": "Point-of-Sale (POS) software for Windows and Linux built with B4X.",
     "repoUrl": "https://mydonepos.com",
     "forumUrl": "",
     "cta": "Visit Site"
