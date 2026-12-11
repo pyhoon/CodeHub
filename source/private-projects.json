@@ -509,7 +509,7 @@
     "tier": "Proprietary",
     "price": "Commercial",
     "platforms": [
-      "PHP"
+      "PHP", "Web"
     ],
     "description": "Laravel PHP Backend and React Frontend for MyB2B site. Using isomorphic template.",
     "repoUrl": "",
