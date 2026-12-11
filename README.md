@@ -2,7 +2,7 @@
 
 # 📦 CodeHub
 
-**A catalog of 176 B4X and cross-platform developer projects by [Poon Yip Hoon (Aeric)](https://github.com/pyhoon) — libraries, frameworks, UI components, tools, templates, and starter kits.**
+**A catalog of 215 B4X and cross-platform developer projects by [Poon Yip Hoon (Aeric)](https://github.com/pyhoon) — libraries, frameworks, UI components, tools, templates, and starter kits.**
 
 [![B4X](https://img.shields.io/badge/B4X-B4A%20%7C%20B4i%20%7C%20B4J-2563EB)](https://www.b4x.com)
 [![Live Site](https://img.shields.io/badge/live-pyhoon.github.io%2FCodeHub-2EA44F)](https://pyhoon.github.io/CodeHub/)
