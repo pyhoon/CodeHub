@@ -50,10 +50,10 @@
   {
     "name": "LanyardMCP",
     "category": "Frameworks & Servers",
-    "tier": "Commercial",
+    "tier": "Experimental",
     "price": "Commercial",
     "platforms": ["B4J"],
-    "description": "A test MCP server build from Lanyard template.",
+    "description": "A test MCP server built from the Lanyard template.",
     "repoUrl": "https://github.com/pyhoon/pakai-lanyard",
     "forumUrl": "",
     "cta": "Visit Site",

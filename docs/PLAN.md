@@ -16,7 +16,7 @@ site source on `main` changes.
 | Item | Status |
 | :--- | :--- |
 | Static site source | `source/index.html` + `source/projects.json` + `source/private-projects.json` |
-| Catalog size | 174 public entries plus manual private entries |
+| Catalog size | 179 entries (174 public + 5 private) |
 | Build step required | None (vanilla HTML/CSS/JS, CDN assets) |
 | Package manager / bundler | None |
 | CI/CD | GitHub Actions (`.github/workflows/deploy-pages.yml`) |
@@ -116,7 +116,7 @@ npx --yes serve -l 8080
 * Platform tags and descriptions were corrected against each project's current
   documentation (for example Charta and Repot support B4J and B4A, while
   ChocoBun and MyDonePOS are B4J-only).
-* The catalog was expanded from 10 listed projects to **176 entries**,
+* The catalog was expanded from 10 listed projects to **179 entries**,
   including non-B4X work, with type and platform counts shown on the site and
   in the README. Forks (40), archived repositories, and the profile/assets
   repos are intentionally excluded; private/closed-source entries are added

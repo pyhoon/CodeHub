@@ -38,6 +38,12 @@ const allowedPlatforms = new Set([
   "Other",
 ]);
 const requiredStringFields = ["name", "category", "description", "cta"];
+const allowedTiers = new Set([
+  "Open Source",
+  "Starter Kit",
+  "Commercial",
+  "Experimental",
+]);
 const placeholderHosts = new Set([
   "github.com",
   "www.github.com",
@@ -123,6 +129,10 @@ const validateEntries = (items, source) => {
 
     if (project.private !== undefined && typeof project.private !== "boolean") {
       fail(`${label}: "private" must be true or false when present.`);
+    }
+
+    if (project.tier !== undefined && !allowedTiers.has(project.tier)) {
+      fail(`${label}: tier "${project.tier}" is not one of ${[...allowedTiers].join(", ")}.`);
     }
 
     if (!allowedCategories.has(project.category)) {

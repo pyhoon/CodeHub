@@ -16,31 +16,31 @@
 
 ## 📊 Catalog at a Glance
 
-**176 projects** across 10 types — 174 public entries plus 2 manually listed private projects.
+**179 projects** across 10 types — 174 public entries plus 5 manually listed private projects.
 
 | Type | Projects |
 | :--- | ---: |
-| Frameworks & Servers | 15 |
+| Frameworks & Servers | 16 |
 | Database & ORM | 11 |
 | UI & Reporting | 21 |
 | Libraries & Components | 24 |
-| Tools & Utilities | 23 |
+| Tools & Utilities | 24 |
 | Templates & Boilerplates | 23 |
 | Apps & Examples | 38 |
 | Learning & Resources | 10 |
 | Legacy & Non-B4X | 9 |
-| Starter Kits & Commercial | 2 |
-| **Total** | **176** |
+| Starter Kits & Commercial | 3 |
+| **Total** | **179** |
 
 Platform tags (multi-platform projects are counted once per tag):
 
 | Platform | Projects |
 | :--- | ---: |
-| B4J | 70 |
-| B4X | 60 |
+| B4J | 71 |
+| B4X | 61 |
 | B4A | 28 |
 | B4i | 6 |
-| CLI | 6 |
+| CLI | 7 |
 | B4R | 4 |
 | VB6 | 4 |
 | Java | 2 |
@@ -48,7 +48,7 @@ Platform tags (multi-platform projects are counted once per tag):
 | Web | 2 |
 | Python | 1 |
 | PHP | 1 |
-| **Total tags** | **186** |
+| **Total tags** | **189** |
 
 ➡️ **[Browse the full catalog](https://pyhoon.github.io/CodeHub/)** — filter by type or platform, or search by name and description. The same data is available in [`source/projects.json`](source/projects.json).
 
@@ -94,6 +94,12 @@ Private or closed-source projects that the repository scan cannot see can be add
 | **[register-user-b4a](https://github.com/pyhoon/register-user-b4a)** | Complete Android user authentication template (Register, Login, View Members, Password Reset). | `B4A` | Open Source | [Repo](https://github.com/pyhoon/register-user-b4a) |
 | **[ChocoBun](https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/)** | Local-first Kanban board for B4J with SQLite storage, a reusable .b4xlib, and a desktop starter project. | `B4J` | Starter Kit · Private | [Details](https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/) |
 | **[MyDonePOS](https://mydonepos.com)** | Point-of-Sale (POS) software for Windows and Linux built with B4X. | `B4J` | Commercial · Private | [Website](https://mydonepos.com) |
+
+### 🧪 Experimental
+
+| Project | Description | Platforms | Tier | Links |
+| :--- | :--- | :---: | :---: | :--- |
+| **LanyardMCP** | A test MCP server built from the Lanyard template. | `B4J` | Experimental · Private | Private — on request |
 
 ---
 

@@ -90,10 +90,13 @@
           <div>
             <!-- Top Badges -->
             <div class="flex items-center justify-between gap-2 mb-3">
-              <div class="flex items-center gap-1.5">
+              <div class="flex items-center gap-1.5 flex-wrap">
                 <span class="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700" x-text="item.category"></span>
                 <template x-if="item.private">
                   <span class="text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded bg-slate-800 text-white">Private</span>
+                </template>
+                <template x-if="item.tier === 'Experimental'">
+                  <span class="text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded bg-violet-100 text-violet-700">Experimental</span>
                 </template>
               </div>
               <span
