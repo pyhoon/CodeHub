@@ -1,0 +1,112 @@
+[
+  {
+    "name": "pakai-server-b4j",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": ["B4J"],
+    "description": "Full-stack web development framework and Web API server built on B4J (BATH stack ready).",
+    "repoUrl": "https://github.com",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniHTML3",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": ["B4X"],
+    "description": "Lightweight HTML builder and templating helper for B4X web projects.",
+    "repoUrl": "https://github.com",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniORMUtils-B4X",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": ["B4A", "B4i", "B4J"],
+    "description": "Mini object–relational mapping (ORM) library for creating DB schemas and SQL queries on SQLite, MariaDB, and MySQL.",
+    "repoUrl": "https://github.com",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4XFlexibleDialog",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": ["B4A", "B4i", "B4J"],
+    "description": "Customizable, cross-platform preferences and settings UI dialog for B4X applications.",
+    "repoUrl": "https://github.com",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Charta",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": ["B4A", "B4i", "B4J"],
+    "description": "Cross-platform charting and data visualization library for B4X.",
+    "repoUrl": "https://github.com",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Repot",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": ["B4A", "B4i", "B4J"],
+    "description": "Lightweight reporting and document generation tool for B4X applications.",
+    "repoUrl": "https://github.com",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "ChocoBun",
+    "category": "Starter Kits & Commercial",
+    "tier": "Starter Kit",
+    "price": "$10",
+    "platforms": ["B4A", "B4J"],
+    "description": "Offline-first inventory sync starter kit and template powered by MiniORMUtils & Pakai Server.",
+    "repoUrl": "https://github.com",
+    "forumUrl": "",
+    "cta": "Get Starter Kit"
+  },
+  {
+    "name": "lhdn-einvoice-api-client-b4x",
+    "category": "Starter Kits & Commercial",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": ["B4A", "B4i", "B4J"],
+    "description": "LHDN Malaysia MyInvois e-Invoice API client implementation across mobile and desktop.",
+    "repoUrl": "https://github.com",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "register-user-b4a",
+    "category": "Starter Kits & Commercial",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": ["B4A"],
+    "description": "Complete Android user authentication template (Register, Login, View Members, Password Reset).",
+    "repoUrl": "https://github.com",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MyDonePOS",
+    "category": "Starter Kits & Commercial",
+    "tier": "Commercial",
+    "price": "Commercial",
+    "platforms": ["B4A", "B4J"],
+    "description": "Point-of-Sale (POS) software solution built with B4X.",
+    "repoUrl": "https://mydonepos.com",
+    "forumUrl": "",
+    "cta": "Visit Site"
+  }
+]
