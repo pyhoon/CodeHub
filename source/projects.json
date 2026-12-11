@@ -1610,16 +1610,16 @@
   },
   {
     "name": "customer-support-ticketing-b4j",
-    "category": "Apps & Examples",
-    "tier": "Open Source",
-    "price": "Free",
+    "category": "Starter Kits & Commercial",
+    "tier": "Starter Kit",
+    "price": "$60",
     "platforms": [
       "B4J"
     ],
     "description": "Customer Support Ticketing System built with B4J as backend",
     "repoUrl": "https://github.com/pyhoon/customer-support-ticketing-b4j",
-    "forumUrl": "",
-    "cta": "View Repo"
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-support-ticketing-system.148982/",
+    "cta": "Get Starter Kit"
   },
   {
     "name": "Cyberpunk2077",
