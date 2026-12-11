@@ -16,7 +16,7 @@ site source on `main` changes.
 | Item | Status |
 | :--- | :--- |
 | Static site source | `source/index.html` + `source/projects.json` + `source/private-projects.json` |
-| Catalog size | 175 public entries plus manual private entries |
+| Catalog size | 174 public entries plus manual private entries |
 | Build step required | None (vanilla HTML/CSS/JS, CDN assets) |
 | Package manager / bundler | None |
 | CI/CD | GitHub Actions (`.github/workflows/deploy-pages.yml`) |

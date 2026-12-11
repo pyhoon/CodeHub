@@ -16,7 +16,7 @@
 
 ## 📊 Catalog at a Glance
 
-**176 projects** across 10 types — 175 public entries plus 1 manually listed private project.
+**176 projects** across 10 types — 174 public entries plus 2 manually listed private projects.
 
 | Type | Projects |
 | :--- | ---: |
@@ -92,7 +92,7 @@ Private or closed-source projects that the repository scan cannot see can be add
 | Project | Description | Platforms | Tier | Links |
 | :--- | :--- | :---: | :---: | :--- |
 | **[register-user-b4a](https://github.com/pyhoon/register-user-b4a)** | Complete Android user authentication template (Register, Login, View Members, Password Reset). | `B4A` | Open Source | [Repo](https://github.com/pyhoon/register-user-b4a) |
-| **[ChocoBun](https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/)** | Local-first Kanban board for B4J with SQLite storage, a reusable .b4xlib, and a desktop starter project. | `B4J` | Starter Kit | [Details](https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/) |
+| **[ChocoBun](https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/)** | Local-first Kanban board for B4J with SQLite storage, a reusable .b4xlib, and a desktop starter project. | `B4J` | Starter Kit · Private | [Details](https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/) |
 | **[MyDonePOS](https://mydonepos.com)** | Point-of-Sale (POS) software for Windows and Linux built with B4X. | `B4J` | Commercial · Private | [Website](https://mydonepos.com) |
 
 ---

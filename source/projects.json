@@ -2270,18 +2270,5 @@
     "repoUrl": "https://github.com/pyhoon/vue3-crud",
     "forumUrl": "https://www.b4x.com/android/forum/threads/web-web-api-tutorial-getting-started.147966/#post-938182",
     "cta": "View Repo"
-  },
-  {
-    "name": "ChocoBun",
-    "category": "Starter Kits & Commercial",
-    "tier": "Starter Kit",
-    "price": "$15",
-    "platforms": [
-      "B4J"
-    ],
-    "description": "Local-first Kanban board for B4J with SQLite storage, a reusable .b4xlib, and a desktop starter project.",
-    "repoUrl": "https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/",
-    "forumUrl": "",
-    "cta": "Get Starter Kit"
   }
 ]
