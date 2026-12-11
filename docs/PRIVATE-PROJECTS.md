@@ -52,7 +52,7 @@ The file is a JSON array. Start from `[]` and add objects:
 | `repoUrl` | No | Public product/contact page. Leave `""` or omit for "Private — on request". |
 | `forumUrl` | No | B4X forum thread, if any. Leave `""` or omit. |
 | `tier` | No | One of `Open Source`, `Starter Kit`, `Commercial`, `Experimental`. |
-| `price` | No | e.g. `Free`, `Commercial`, `$15`. Omit to show a **Private** badge. |
+| `price` | No | e.g. `Free`, `Commercial`, `Own use`, `$15`. Omit to show a **Private** badge. |
 
 ### Categories
 
