@@ -1,9 +1,15 @@
-// Validates source/projects.json before it is published to GitHub Pages.
+// Validates the public catalog and the manually maintained private list.
 // Run locally with: node scripts/validate-catalog.mjs
+//
+// Public entries come from the repository scan in source/projects.json.
+// Private/closed-source entries live in source/private-projects.json and are
+// merged into the site at load time. That file is never touched by the scan.
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 
-const catalogPath = process.argv[2] ?? new URL("../source/projects.json", import.meta.url);
+const publicPath = process.argv[2] ?? new URL("../source/projects.json", import.meta.url);
+const privatePath = new URL("../source/private-projects.json", import.meta.url);
+
 const allowedCategories = new Set([
   "Frameworks & Servers",
   "Database & ORM",
@@ -31,7 +37,7 @@ const allowedPlatforms = new Set([
   "CLI",
   "Other",
 ]);
-const requiredStringFields = ["name", "category", "description", "repoUrl", "cta"];
+const requiredStringFields = ["name", "category", "description", "cta"];
 const placeholderHosts = new Set([
   "github.com",
   "www.github.com",
@@ -60,77 +66,106 @@ const isBarePlaceholder = (value) => {
 const errors = [];
 const fail = (message) => errors.push(message);
 
-let projects;
-try {
-  projects = JSON.parse(readFileSync(catalogPath, "utf8"));
-} catch (error) {
-  console.error(`✖ Could not read or parse ${catalogPath}: ${error.message}`);
-  process.exit(1);
-}
+const readCatalog = (path, label, required) => {
+  if (!existsSync(path)) {
+    if (required) {
+      fail(`${label} is missing.`);
+    }
+    return [];
+  }
 
-if (!Array.isArray(projects)) {
-  console.error("✖ source/projects.json must contain a JSON array.");
-  process.exit(1);
-}
+  let items;
+  try {
+    items = JSON.parse(readFileSync(path, "utf8"));
+  } catch (error) {
+    fail(`${label}: could not read or parse JSON (${error.message}).`);
+    return [];
+  }
 
-if (projects.length === 0) {
-  fail("Catalog is empty; at least one project is required.");
+  if (!Array.isArray(items)) {
+    fail(`${label} must contain a JSON array.`);
+    return [];
+  }
+
+  return items;
+};
+
+const publicProjects = readCatalog(publicPath, "source/projects.json", true);
+const privateProjects = readCatalog(privatePath, "source/private-projects.json", false);
+
+if (publicProjects.length + privateProjects.length === 0) {
+  fail("The catalog is empty; at least one project is required.");
 }
 
 const seenNames = new Set();
 
-projects.forEach((project, index) => {
-  const label = `projects[${index}]${project?.name ? ` (${project.name})` : ""}`;
+const validateEntries = (items, source) => {
+  items.forEach((project, index) => {
+    const label = `${source}[${index}]${project?.name ? ` (${project.name})` : ""}`;
 
-  if (project === null || typeof project !== "object" || Array.isArray(project)) {
-    fail(`${label} must be an object.`);
-    return;
-  }
-
-  for (const field of requiredStringFields) {
-    if (typeof project[field] !== "string" || project[field].trim() === "") {
-      fail(`${label}: "${field}" must be a non-empty string.`);
+    if (project === null || typeof project !== "object" || Array.isArray(project)) {
+      fail(`${label} must be an object.`);
+      return;
     }
-  }
 
-  if (typeof project.name === "string") {
-    if (seenNames.has(project.name)) {
-      fail(`${label}: duplicate name "${project.name}".`);
-    }
-    seenNames.add(project.name);
-  }
-
-  if (!allowedCategories.has(project.category)) {
-    fail(
-      `${label}: category "${project.category}" is not one of ` +
-        [...allowedCategories].join(", ") + "."
-    );
-  }
-
-  if (!Array.isArray(project.platforms) || project.platforms.length === 0) {
-    fail(`${label}: "platforms" must be a non-empty array.`);
-  } else {
-    for (const platform of project.platforms) {
-      if (!allowedPlatforms.has(platform)) {
-        fail(`${label}: platform "${platform}" is not one of ${[...allowedPlatforms].join(", ")}.`);
+    for (const field of requiredStringFields) {
+      if (typeof project[field] !== "string" || project[field].trim() === "") {
+        fail(`${label}: "${field}" must be a non-empty string.`);
       }
     }
-  }
 
-  if (typeof project.repoUrl === "string" && !/^https:\/\//i.test(project.repoUrl)) {
-    fail(`${label}: "repoUrl" must start with https://.`);
-  } else if (typeof project.repoUrl === "string" && isBarePlaceholder(project.repoUrl)) {
-    fail(`${label}: "repoUrl" points to a placeholder (${project.repoUrl}); use the real project or product URL.`);
-  }
-
-  if (project.forumUrl && typeof project.forumUrl === "string") {
-    if (!/^https:\/\//i.test(project.forumUrl)) {
-      fail(`${label}: "forumUrl" must be empty or start with https://.`);
-    } else if (isBarePlaceholder(project.forumUrl)) {
-      fail(`${label}: "forumUrl" points to a placeholder (${project.forumUrl}).`);
+    if (typeof project.name === "string") {
+      if (seenNames.has(project.name)) {
+        fail(`${label}: duplicate name "${project.name}".`);
+      }
+      seenNames.add(project.name);
     }
-  }
-});
+
+    if (project.private !== undefined && typeof project.private !== "boolean") {
+      fail(`${label}: "private" must be true or false when present.`);
+    }
+
+    if (!allowedCategories.has(project.category)) {
+      fail(
+        `${label}: category "${project.category}" is not one of ` +
+          [...allowedCategories].join(", ") + "."
+      );
+    }
+
+    if (!Array.isArray(project.platforms) || project.platforms.length === 0) {
+      fail(`${label}: "platforms" must be a non-empty array.`);
+    } else {
+      for (const platform of project.platforms) {
+        if (!allowedPlatforms.has(platform)) {
+          fail(`${label}: platform "${platform}" is not one of ${[...allowedPlatforms].join(", ")}.`);
+        }
+      }
+    }
+
+    const repoUrl = typeof project.repoUrl === "string" ? project.repoUrl.trim() : "";
+
+    if (repoUrl) {
+      if (!/^https:\/\//i.test(repoUrl)) {
+        fail(`${label}: "repoUrl" must start with https://.`);
+      } else if (isBarePlaceholder(repoUrl)) {
+        fail(`${label}: "repoUrl" points to a placeholder (${repoUrl}); use the real project or product URL.`);
+      }
+    } else if (!project.private) {
+      fail(`${label}: "repoUrl" is required for public projects (set "private": true to omit it).`);
+    }
+
+    if (project.forumUrl && typeof project.forumUrl === "string") {
+      if (!/^https:\/\//i.test(project.forumUrl)) {
+        fail(`${label}: "forumUrl" must be empty or start with https://.`);
+      } else if (isBarePlaceholder(project.forumUrl)) {
+        fail(`${label}: "forumUrl" points to a placeholder (${project.forumUrl}).`);
+      }
+    }
+  });
+};
+
+validateEntries(publicProjects, "projects");
+validateEntries(privateProjects, "private-projects");
 
 if (errors.length > 0) {
   console.error(`✖ Catalog validation failed (${errors.length} issue(s)):`);
@@ -140,4 +175,9 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`✔ Catalog OK: ${projects.length} projects across ${new Set(projects.map((p) => p.category)).size} categories.`);
+const allProjects = [...publicProjects, ...privateProjects];
+console.log(
+  `✔ Catalog OK: ${allProjects.length} projects ` +
+    `(${publicProjects.length} public + ${privateProjects.length} private) ` +
+    `across ${new Set(allProjects.map((p) => p.category)).size} categories.`
+);

@@ -90,11 +90,16 @@
           <div>
             <!-- Top Badges -->
             <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700" x-text="item.category"></span>
+              <div class="flex items-center gap-1.5">
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700" x-text="item.category"></span>
+                <template x-if="item.private">
+                  <span class="text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded bg-slate-800 text-white">Private</span>
+                </template>
+              </div>
               <span
                 :class="item.price === 'Free' ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-800 border-amber-200'"
                 class="text-xs font-bold px-2.5 py-0.5 rounded-full border"
-                x-text="item.price === 'Free' ? 'Free • Open Source' : item.price">
+                x-text="item.price ? (item.price === 'Free' ? 'Free • Open Source' : item.price) : 'Private'">
               </span>
             </div>
 
@@ -117,10 +122,15 @@
                   B4X Forum
                 </a>
               </template>
-              <a :href="item.repoUrl" target="_blank" class="inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-800">
-                <span x-text="item.cta"></span>
-                <span>→</span>
-              </a>
+              <template x-if="item.repoUrl">
+                <a :href="item.repoUrl" target="_blank" class="inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-800">
+                  <span x-text="item.cta"></span>
+                  <span>→</span>
+                </a>
+              </template>
+              <template x-if="!item.repoUrl">
+                <span class="text-xs font-medium text-slate-400">Private — on request</span>
+              </template>
             </div>
           </div>
         </div>
@@ -164,8 +174,20 @@
         projects: [],
         async loadProjects() {
           try {
-            const res = await fetch('./projects.json');
-            this.projects = await res.json();
+            const publicRes = await fetch('./projects.json');
+            const publicProjects = await publicRes.json();
+
+            let privateProjects = [];
+            try {
+              const privateRes = await fetch('./private-projects.json');
+              if (privateRes.ok) {
+                privateProjects = await privateRes.json();
+              }
+            } catch (e) {
+              console.error('Failed to load private-projects.json:', e);
+            }
+
+            this.projects = [...publicProjects, ...privateProjects];
           } catch (e) {
             console.error('Failed to load projects.json:', e);
           } finally {

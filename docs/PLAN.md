@@ -15,8 +15,8 @@ site source on `main` changes.
 
 | Item | Status |
 | :--- | :--- |
-| Static site source | `source/index.html` + `source/projects.json` |
-| Catalog size | 176 original projects across 10 types |
+| Static site source | `source/index.html` + `source/projects.json` + `source/private-projects.json` |
+| Catalog size | 176 scanned projects plus manual private entries |
 | Build step required | None (vanilla HTML/CSS/JS, CDN assets) |
 | Package manager / bundler | None |
 | CI/CD | GitHub Actions (`.github/workflows/deploy-pages.yml`) |
@@ -52,8 +52,9 @@ File: `.github/workflows/deploy-pages.yml`
 2. **Build job**
    * Check out the repository.
    * Run `node scripts/validate-catalog.mjs` to fail fast on malformed
-     `projects.json` (missing fields, unknown categories/platforms, duplicate
-     names). This prevents publishing a page whose catalog cannot render.
+     `projects.json` or `private-projects.json` (missing fields, unknown
+     categories/platforms, duplicate names, placeholder links). This prevents
+     publishing a page whose catalog cannot render.
    * Configure Pages and upload `source/` as the Pages artifact.
 3. **Deploy job** — publish the artifact to the `github-pages` environment.
 
@@ -81,8 +82,8 @@ Subsequent pushes to `main` that touch `source/**` redeploy automatically.
 - [x] <https://pyhoon.github.io/CodeHub/> loads the header, filters, and project cards.
 - [x] `/CodeHub/projects.json` returns the catalog JSON (no 404).
 - [x] Category pills, platform filter, and search all work.
-- [x] Category and platform counts match `source/projects.json` (176 projects,
-  10 types, 186 platform tags).
+- [x] Category and platform counts match the combined public + manual private
+  catalog in `source/projects.json` and `source/private-projects.json`.
 - [x] Project links use `https://` and open in a new tab.
 - [x] All catalog, forum, documentation, and support links resolve (LinkedIn
   blocks bot requests with HTTP 999 but the profile URL is correct; B4X

@@ -52,6 +52,10 @@ Platform tags (multi-platform projects are counted once per tag):
 
 ➡️ **[Browse the full catalog](https://pyhoon.github.io/CodeHub/)** — filter by type or platform, or search by name and description. The same data is available in [`source/projects.json`](source/projects.json).
 
+### ➕ Manually add a private project
+
+Private or closed-source projects that the repository scan cannot see can be added to [`source/private-projects.json`](source/private-projects.json). The site merges that file at load time and the scanner never overwrites it. Entries can omit `repoUrl` and show a **Private** badge with “Private — on request”. See [docs/PRIVATE-PROJECTS.md](docs/PRIVATE-PROJECTS.md) for the format and allowed categories/platforms.
+
 ---
 
 ## ⭐ Featured Projects
