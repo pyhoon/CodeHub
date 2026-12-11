@@ -95,7 +95,7 @@ The file is a JSON array. Start from `[]` and add objects:
    It should print something like:
 
    ```
-   ✔ Catalog OK: 215 projects (174 public + 41 private) across 11 categories.
+   ✔ Catalog OK: 226 projects (183 public + 43 private) across 11 categories.
    ```
 
 4. Preview locally:

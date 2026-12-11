@@ -2,7 +2,7 @@
 
 # 📦 CodeHub
 
-**A catalog of 215 B4X and cross-platform developer projects by [Poon Yip Hoon (Aeric)](https://github.com/pyhoon) — libraries, frameworks, UI components, tools, templates, and starter kits.**
+**A catalog of 226 B4X and cross-platform developer projects by [Poon Yip Hoon (Aeric)](https://github.com/pyhoon) — libraries, frameworks, UI components, tools, templates, and starter kits.**
 
 [![B4X](https://img.shields.io/badge/B4X-B4A%20%7C%20B4i%20%7C%20B4J-2563EB)](https://www.b4x.com)
 [![Live Site](https://img.shields.io/badge/live-pyhoon.github.io%2FCodeHub-2EA44F)](https://pyhoon.github.io/CodeHub/)
@@ -16,7 +16,7 @@
 
 ## 📊 Catalog at a Glance
 
-**215 projects** across 11 types — 174 public entries plus 41 manually listed private projects.
+**226 projects** across 11 types — 183 public entries plus 43 manually listed private projects.
 
 | Type | Projects |
 | :--- | ---: |
@@ -26,30 +26,30 @@
 | Libraries & Components | 27 |
 | Tools & Utilities | 26 |
 | Templates & Boilerplates | 23 |
-| Apps & Examples | 43 |
-| Learning & Resources | 10 |
-| Legacy & Non-B4X | 9 |
-| Freelance | 2 |
-| Starter Kits & Commercial | 15 |
-| **Total** | **215** |
+| Apps & Examples | 42 |
+| Learning & Resources | 12 |
+| Legacy & Non-B4X | 15 |
+| Freelance | 4 |
+| Starter Kits & Commercial | 17 |
+| **Total** | **226** |
 
 Platform tags (multi-platform projects are counted once per tag):
 
 | Platform | Projects |
 | :--- | ---: |
-| B4J | 87 |
-| B4X | 76 |
-| B4A | 34 |
+| B4J | 88 |
+| B4X | 78 |
+| B4A | 35 |
 | B4i | 6 |
 | CLI | 7 |
 | B4R | 4 |
-| VB6 | 4 |
+| VB6 | 9 |
 | Java | 2 |
 | VB.NET | 2 |
 | Web | 2 |
-| Python | 1 |
-| PHP | 1 |
-| **Total tags** | **226** |
+| Python | 2 |
+| PHP | 3 |
+| **Total tags** | **238** |
 
 ➡️ **[Browse the full catalog](https://pyhoon.github.io/CodeHub/)** — filter by type or platform, or search by name and description. The same data is available in [`source/projects.json`](source/projects.json).
 

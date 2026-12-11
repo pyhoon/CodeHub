@@ -1126,6 +1126,19 @@
     "cta": "View Repo"
   },
   {
+    "name": "B-POS - Simple point of sale",
+    "category": "Starter Kits & Commercial",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A", "B4J"
+    ],
+    "description": "A simple Android and desktop (contributed by aeric) POS app\n(forked from https://github.com/nigelwhitfield/bpos)",
+    "repoUrl": "https://github.com/pyhoon/bpos",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b-pos-simple-point-of-sale.159054/",
+    "cta": "View Repo"
+  },  
+  {
     "name": "localizator-file-converter-b4j",
     "category": "Tools & Utilities",
     "tier": "Open Source",
@@ -1870,16 +1883,16 @@
   },
   {
     "name": "shao-b4j",
-    "category": "Apps & Examples",
-    "tier": "Open Source",
-    "price": "Free",
+    "category": "Starter Kits & Commercial",
+    "tier": "Starter Kit",
+    "price": "$100",
     "platforms": [
       "B4J"
     ],
     "description": "A micro blogging site built with B4X",
-    "repoUrl": "https://github.com/pyhoon/shao-b4j",
-    "forumUrl": "",
-    "cta": "View Repo"
+    "repoUrl": "https://www.b4x.com/android/forum/direct-messages/add?to=aeric",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-shao-micro-blog-api-server-and-web-client.149391/",
+    "cta": "Get Starter Kit"
   },
   {
     "name": "simple-htmx-project-b4j",
@@ -1904,7 +1917,7 @@
     ],
     "description": "A nice Todo List Android app created using B4A",
     "repoUrl": "https://github.com/pyhoon/todo-b4a",
-    "forumUrl": "",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/todo-list-source-code.115532/",
     "cta": "View Repo"
   },
   {
@@ -1917,7 +1930,7 @@
     ],
     "description": "A nice Todo List iOS app created using B4i",
     "repoUrl": "https://github.com/pyhoon/todo-b4i",
-    "forumUrl": "",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/todo-list-source-code.117223/",
     "cta": "View Repo"
   },
   {
@@ -2077,6 +2090,19 @@
     "cta": "View Repo"
   },
   {
+    "name": "JiaoXue-B4J",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "教学-B4J (forked from pliroforikos/Teaching-B4J)",
+    "repoUrl": "https://github.com/pyhoon/JiaoXue-B4J",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/teaching-b4j-to-high-school-students.132035/",
+    "cta": "View Repo"
+  },  
+  {
     "name": "b4x-in-3-minutes",
     "category": "Learning & Resources",
     "tier": "Open Source",
@@ -2112,6 +2138,19 @@
     ],
     "description": "Learn Django and Python to build a blog from https://tutorial.djangogirls.org/",
     "repoUrl": "https://github.com/pyhoon/my-first-blog-django-python",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "android-emulator-skins",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "Python"
+    ],
+    "description": "This is a collection of Android emulator skins for various of devices. (forked from mingchen/android-emulator-skins)",
+    "repoUrl": "https://github.com/pyhoon/android-emulator-skins",
     "forumUrl": "",
     "cta": "View Repo"
   },
@@ -2207,6 +2246,71 @@
     "cta": "View Repo"
   },
   {
+    "name": "sqlite3-vb6",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB6"
+    ],
+    "description": "Visual Basic 6 with SQLite3 database.. original coded by ApoNie http://GeeKzLife.Net (forked from RobbiNespu/VB6-Sqlite3)",
+    "repoUrl": "https://github.com/pyhoon/sqlite3-vb6",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "aeric-tutorial-on-how-to-load-images-in-crystal-reports-dynamically-using-visual-basic-6-a__1-70000",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB6"
+    ],
+    "description": "Tutorial on How to Load images in Crystal Reports dynamically Using Visual Basic 6 and Access 2000 (forked from Planet-Source-Code/aeric-tutorial-on-how-to-load-images-in-crystal-reports-dynamically-using-visual-basic-6-a__1-70000)",
+    "repoUrl": "https://github.com/pyhoon/aeric-tutorial-on-how-to-load-images-in-crystal-reports-dynamically-using-visual-basic-6-a__1-70000",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "aeric-serialkeygen__1-67287",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB6"
+    ],
+    "description": "Demonstrate how to Generate a simple Serial Number and make a Key application to unlock the Serial Number Protection system (make a KeyGen to crack it). (forked from Planet-Source-Code/aeric-serialkeygen__1-67287)",
+    "repoUrl": "https://github.com/pyhoon/aeric-serialkeygen__1-67287",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "aeric-mcontact-telephone-directory-with-birthday-search__1-69417",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB6"
+    ],
+    "description": "MContact (Telephone Directory with Birthday Search) (forked from Planet-Source-Code/aeric-mcontact-telephone-directory-with-birthday-search__1-69417)",
+    "repoUrl": "https://github.com/pyhoon/aeric-mcontact-telephone-directory-with-birthday-search__1-69417",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "aeric-classic-aeroplane-game__1-67230 ",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB6"
+    ],
+    "description": "Classic Aeroplane Game (forked from Planet-Source-Code/aeric-classic-aeroplane-game__1-67230)",
+    "repoUrl": "https://github.com/pyhoon/aeric-classic-aeroplane-game__1-67230",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
     "name": "register-user-php",
     "category": "Legacy & Non-B4X",
     "tier": "Open Source",
@@ -2219,6 +2323,19 @@
     "forumUrl": "",
     "cta": "View Repo"
   },
+  {
+    "name": "phpsqlitecms",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "PHP"
+    ],
+    "description": "phpSQLiteCMS is a simple and lightweight web content management system based on PHP and SQLite. (forked from ilosuna/phpsqlitecms)",
+    "repoUrl": "https://github.com/pyhoon/phpsqlitecms",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },  
   {
     "name": "star-hotel-vb6",
     "category": "Legacy & Non-B4X",
