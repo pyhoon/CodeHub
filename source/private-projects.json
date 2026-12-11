@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "name": "MyDonePOS",
+    "category": "Starter Kits & Commercial",
+    "tier": "Commercial",
+    "price": "Commercial",
+    "platforms": ["B4J"],
+    "description": "Point-of-Sale (POS) software for Windows and Linux built with B4X.",
+    "repoUrl": "https://mydonepos.com",
+    "forumUrl": "",
+    "cta": "Visit Site",
+    "private": true
+  }
+]

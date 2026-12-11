@@ -116,6 +116,8 @@ The file is a JSON array. Start from `[]` and add objects:
 
 - The scanner only manages `source/projects.json`; it never edits
   `source/private-projects.json`.
+- `MyDonePOS` is maintained here as a private-source commercial project, with
+  its public website kept as the action link.
 - Removing an entry is just deleting its object from the array.
 - If you add a public product page later, put it in `repoUrl` and change `cta`
   (for example `Visit Site`); the "Private — on request" text disappears.
