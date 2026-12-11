@@ -7,7 +7,7 @@
     "platforms": ["B4J"],
     "description": "Point-of-Sale (POS) software for Windows and Linux built with B4X.",
     "repoUrl": "https://mydonepos.com",
-    "forumUrl": "",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/point-of-sales-pos.137514/",
     "cta": "Visit Site",
     "private": true
   },
@@ -18,8 +18,8 @@
     "price": "$15",
     "platforms": ["B4J"],
     "description": "Local-first Kanban board for B4J with SQLite storage, a reusable .b4xlib, and a desktop starter project.",
-    "repoUrl": "https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/",
-    "forumUrl": "",
+    "repoUrl": "https://www.b4x.com/android/forum/direct-messages/add?to=aeric",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/",
     "cta": "Get Starter Kit",
     "private": true
   },
@@ -114,9 +114,9 @@
     "price": "Internal use",
     "platforms": ["B4X"],
     "description": "Report Designer for Repot Engine.",
-    "repoUrl": "https://github.com/pyhoon/Repot",
+    "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-report-engine.172472/",
-    "cta": "Visit Site",
+    "cta": "Visit Forum",
     "private": true
   },
   {
@@ -236,7 +236,7 @@
     "description": "LHDNM MyInvois B4X SDK.",
     "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-myinvois-sdk-for-malaysia-e-invoicing.171419/",
-    "cta": "Visit Site",
+    "cta": "Visit Forum",
     "private": true
   },
   {
@@ -270,9 +270,9 @@
     "price": "Internal use",
     "platforms": ["B4X"],
     "description": "An ORM library that cover multiple types of database and encapsulate the SQL queries for B4X projects.",
-    "repoUrl": "https://github.com/pyhoon/MiniORMUtils-B4X",
+    "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-sql-miniormutils.166030/",
-    "cta": "Visit Site",
+    "cta": "Visit Forum",
     "private": true
   },
   {
@@ -344,7 +344,7 @@
     "description": "A tool to create a UI template from existing database schema.",
     "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/wizard-of-orm.169017/",
-    "cta": "Visit Site",
+    "cta": "Visit Forum",
     "private": true
   },
   {
@@ -354,7 +354,7 @@
     "price": "Internal use",
     "platforms": ["B4X"],
     "description": "A simple inventory and thermal receipt printer mobile app.",
-    "repoUrl": "https://play.google.com/store/apps/details?id=com.puterise.minipos",
+    "repoUrl": "https://play.google.com/store/apps/details?id=com.puterise.minipos.eco",
     "forumUrl": "https://www.b4x.com/android/forum/threads/minipos-simple-receipt-printer.170184/",
     "cta": "Visit Store",
     "private": true
@@ -380,7 +380,7 @@
     "description": "BillPlz Payment Gateway Demo Client.",
     "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/billplz-demo.170091/",
-    "cta": "Visit Site",
+    "cta": "Visit Forum",
     "private": true
   },
   {
@@ -392,7 +392,7 @@
     "description": "BillPlz Payment Gateway Demo Server.",
     "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/billplz-demo.170091/",
-    "cta": "Visit Site",
+    "cta": "Visit Forum",
     "private": true
   },
 {
@@ -452,7 +452,7 @@
     "description": "FrostedGlass (Glassmorphism) effect.",
     "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/frostedglass-aka-glassmorphism.165671/",
-    "cta": "Visit Site",
+    "cta": "Visit Forum",
     "private": true
   },
   {
@@ -476,7 +476,7 @@
     "description": "FCM Server Example.",
     "repoUrl": "",
     "forumUrl": "https://www.b4x.com/android/forum/threads/fcm-web-api-server.166382/",
-    "cta": "Visit Site",
+    "cta": "Visit Forum",
     "private": true
   },
   {
