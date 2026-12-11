@@ -16,7 +16,7 @@
 
 ## 📊 Catalog at a Glance
 
-**212 projects** across 11 types — 174 public entries plus 38 manually listed private projects.
+**215 projects** across 11 types — 174 public entries plus 41 manually listed private projects.
 
 | Type | Projects |
 | :--- | ---: |
@@ -26,20 +26,20 @@
 | Libraries & Components | 27 |
 | Tools & Utilities | 26 |
 | Templates & Boilerplates | 23 |
-| Apps & Examples | 42 |
+| Apps & Examples | 43 |
 | Learning & Resources | 10 |
 | Legacy & Non-B4X | 9 |
-| Freelance | 1 |
-| Starter Kits & Commercial | 14 |
-| **Total** | **212** |
+| Freelance | 2 |
+| Starter Kits & Commercial | 15 |
+| **Total** | **215** |
 
 Platform tags (multi-platform projects are counted once per tag):
 
 | Platform | Projects |
 | :--- | ---: |
-| B4J | 86 |
+| B4J | 87 |
 | B4X | 76 |
-| B4A | 32 |
+| B4A | 34 |
 | B4i | 6 |
 | CLI | 7 |
 | B4R | 4 |
@@ -49,7 +49,7 @@ Platform tags (multi-platform projects are counted once per tag):
 | Web | 2 |
 | Python | 1 |
 | PHP | 1 |
-| **Total tags** | **223** |
+| **Total tags** | **226** |
 
 ➡️ **[Browse the full catalog](https://pyhoon.github.io/CodeHub/)** — filter by type or platform, or search by name and description. The same data is available in [`source/projects.json`](source/projects.json).
 
