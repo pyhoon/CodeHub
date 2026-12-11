@@ -1,24 +1,277 @@
 [
   {
+    "name": "EndsMeet",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J server library for real-time messaging and event handling.",
+    "repoUrl": "https://github.com/pyhoon/EndsMeet",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-server-endsmeet.167395/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Gemini_Server",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J server that exposes Google Gemini AI through a REST API.",
+    "repoUrl": "https://github.com/pyhoon/Gemini_Server",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "inti-b4j",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Core library of the Pakai web framework.",
+    "repoUrl": "https://github.com/pyhoon/inti-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jAPI",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "API Server with MySQL backend",
+    "repoUrl": "https://github.com/pyhoon/jAPI",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "lhdn-einvoice-api-client-b4x",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A",
+      "B4i",
+      "B4J"
+    ],
+    "description": "LHDN Malaysia MyInvois e-Invoice API client implementation across mobile and desktop.",
+    "repoUrl": "https://github.com/pyhoon/lhdn-einvoice-api-client-b4x",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-malaysian-e-invoice-api-client.162649/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "mcp-server-b4j",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J Model Context Protocol (MCP) Server using Stdio",
+    "repoUrl": "https://github.com/pyhoon/mcp-server-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/model-context-protocol-mcp-server-using-stdio.169693/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "mcp-server-http-streamable-b4j",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Streamable HTTP transport for a B4J Model Context Protocol server.",
+    "repoUrl": "https://github.com/pyhoon/mcp-server-http-streamable-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "minimalist-api-b4j",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Build REST API Server with MinimaList Using B4X Template",
+    "repoUrl": "https://github.com/pyhoon/minimalist-api-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MinimaListController-B4J",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "For use in MinimaList API Server template to create Web or Api Controllers",
+    "repoUrl": "https://github.com/pyhoon/MinimaListController-B4J",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
     "name": "pakai-server-b4j",
     "category": "Frameworks & Servers",
     "tier": "Open Source",
     "price": "Free",
-    "platforms": ["B4J"],
+    "platforms": [
+      "B4J"
+    ],
     "description": "Full-stack web development framework and Web API server built on B4J (BATH stack ready).",
     "repoUrl": "https://github.com/pyhoon/pakai-server-b4j",
     "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-web-pakai-server-v6.169224/",
     "cta": "View Repo"
   },
   {
-    "name": "MiniHTML3",
+    "name": "qrcode-generator-server-b4j",
     "category": "Frameworks & Servers",
     "tier": "Open Source",
     "price": "Free",
-    "platforms": ["B4X"],
-    "description": "Lightweight fluent HTML builder and templating helper for B4J, B4A, and B4i.",
-    "repoUrl": "https://github.com/pyhoon/MiniHTML3",
-    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-minihtml3.171326/",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J service that generates QR codes on demand.",
+    "repoUrl": "https://github.com/pyhoon/qrcode-generator-server-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "quiz-server-b4j",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "API Server / Web Service for B4XQuiz (with SSL)",
+    "repoUrl": "https://github.com/pyhoon/quiz-server-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "user-login-server-b4j",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J server template for creating web api server to serve B4X native clients created using User Login Client",
+    "repoUrl": "https://github.com/pyhoon/user-login-server-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-user-login-server.161913/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "webapi-b4j",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "A boilerplate for creating CRUD based Web API.",
+    "repoUrl": "https://github.com/pyhoon/webapi-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-api-template.133764/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "WebApiController-B4J",
+    "category": "Frameworks & Servers",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "For use in Web API Server 2 template to create Web or Api Controllers",
+    "repoUrl": "https://github.com/pyhoon/WebApiController-B4J",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "closedb-b4j",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Change SQLite journal mode WAL to DELETE",
+    "repoUrl": "https://github.com/pyhoon/closedb-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jAdmin",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "a simple database management written in B4J",
+    "repoUrl": "https://github.com/pyhoon/jAdmin",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jdbf",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "Java"
+    ],
+    "description": "A java reader/writer for DBF database file",
+    "repoUrl": "https://github.com/pyhoon/jdbf",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jdbf-b4j",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Read/Write DBF file with jDBF in B4J",
+    "repoUrl": "https://github.com/pyhoon/jdbf-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniORM-B4X",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "MiniORM B4X project template",
+    "repoUrl": "https://github.com/pyhoon/MiniORM-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-b4x-miniorm-b4a-b4i-b4j.165499/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniORM-Demo-B4X",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "An example of using MiniORMUtils library to create cross platform database CRUD apps for Android (B4A), iOS (B4i), Desktop (B4J)",
+    "repoUrl": "https://github.com/pyhoon/MiniORM-Demo-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-miniormutils-sql-query-builder.141446/",
     "cta": "View Repo"
   },
   {
@@ -26,10 +279,131 @@
     "category": "Database & ORM",
     "tier": "Open Source",
     "price": "Free",
-    "platforms": ["B4A", "B4i", "B4J"],
+    "platforms": [
+      "B4A",
+      "B4i",
+      "B4J"
+    ],
     "description": "Mini object–relational mapping (ORM) library for creating DB schemas and running SQL queries on SQLite, MariaDB, and MySQL.",
     "repoUrl": "https://github.com/pyhoon/MiniORMUtils-B4X",
     "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-sql-miniormutils.166030/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "modgen-b4j",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "MiniORM Models Code Generator",
+    "repoUrl": "https://github.com/pyhoon/modgen-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/miniorm-models-code-generator-convert-type-to-code-for-generating-database-table.170835/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "PakaiAsadi",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Pakai Asadi is an embedded SQLite administration component for B4J.",
+    "repoUrl": "https://github.com/pyhoon/PakaiAsadi",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/pakai-asadi.172393/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "SQLiteBackup-B4A",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Backup SQLite using VACUUM INTO and Save As into a user selected location using FileProvider",
+    "repoUrl": "https://github.com/pyhoon/SQLiteBackup-B4A",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "SQLiteMemDB",
+    "category": "Database & ORM",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4X demo of an in-memory SQLite database with automatic persistence and cleanup.",
+    "repoUrl": "https://github.com/pyhoon/SQLiteMemDB",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Aeric-XUI-Views-B4X",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "XUI Views - Cross platform views and dialogs",
+    "repoUrl": "https://github.com/pyhoon/Aeric-XUI-Views-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-aeric-xui-views.171008/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "AericB4XPreferencesDialog",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4XPreferencesDialog modified by Aeric",
+    "repoUrl": "https://github.com/pyhoon/AericB4XPreferencesDialog",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "AtlantaFx-Theme-UI",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J UI theme built on the AtlantaFX JavaFX theme collection.",
+    "repoUrl": "https://github.com/pyhoon/AtlantaFx-Theme-UI",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4XDrawerDashUI",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Dashboard UI built with B4XDrawer navigation components.",
+    "repoUrl": "https://github.com/pyhoon/B4XDrawerDashUI",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4XDrawerUI",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Drawer navigation UI component for B4X.",
+    "repoUrl": "https://github.com/pyhoon/B4XDrawerUI",
+    "forumUrl": "",
     "cta": "View Repo"
   },
   {
@@ -37,10 +411,52 @@
     "category": "UI & Reporting",
     "tier": "Open Source",
     "price": "Free",
-    "platforms": ["B4A", "B4J"],
+    "platforms": [
+      "B4A",
+      "B4J"
+    ],
     "description": "Customizable, cross-platform preferences and settings dialog for B4J and B4A applications.",
     "repoUrl": "https://github.com/pyhoon/B4XFlexibleDialog",
     "forumUrl": "https://www.b4x.com/android/forum/threads/b4xflexibledialog-a-customizable-cross-platform-preferences-and-settings-ui-for-b4x.172294/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4XLoadingIndicator-b4x",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Add extra loading indicators contributed by Star-Dust",
+    "repoUrl": "https://github.com/pyhoon/B4XLoadingIndicator-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4XTableSample-B4X",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4XTable with add, edit, delete and download list of android devices",
+    "repoUrl": "https://github.com/pyhoon/B4XTableSample-B4X",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4XUI",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Collection of reusable B4X UI components.",
+    "repoUrl": "https://github.com/pyhoon/B4XUI",
+    "forumUrl": "",
     "cta": "View Repo"
   },
   {
@@ -48,10 +464,91 @@
     "category": "UI & Reporting",
     "tier": "Open Source",
     "price": "Free",
-    "platforms": ["B4A", "B4J"],
+    "platforms": [
+      "B4A",
+      "B4J"
+    ],
     "description": "Headless charting library for B4X that renders deterministic PNG or SVG charts on B4J and B4A.",
     "repoUrl": "https://github.com/pyhoon/Charta",
     "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-chart-library.172788/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "CLVMouseScroll-B4J",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Adds mouse-wheel scrolling and click behavior to CustomListView in B4J.",
+    "repoUrl": "https://github.com/pyhoon/CLVMouseScroll-B4J",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "CreateB4XFontExample-B4X",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Example showing how to create and use custom icon fonts in B4X.",
+    "repoUrl": "https://github.com/pyhoon/CreateB4XFontExample-B4X",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "daisyUIcollapse",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4X demo of a collapsible daisyUI component.",
+    "repoUrl": "https://github.com/pyhoon/daisyUIcollapse",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "DataAdapter-B4X",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "A paging panel showing only 1 row of data (code modified from B4XTable)",
+    "repoUrl": "https://github.com/pyhoon/DataAdapter-B4X",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "gnome-style-quick-settings-dropdown",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Gnome-style Quick Settings Dropdown",
+    "repoUrl": "https://github.com/pyhoon/gnome-style-quick-settings-dropdown",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/gnome-style-quick-settings-dropdown.172092/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "PakaiUI",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J web UI component library for Pakai Server.",
+    "repoUrl": "https://github.com/pyhoon/PakaiUI",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/pakaiui.172430/",
     "cta": "View Repo"
   },
   {
@@ -59,10 +556,1719 @@
     "category": "UI & Reporting",
     "tier": "Open Source",
     "price": "Free",
-    "platforms": ["B4A", "B4J"],
+    "platforms": [
+      "B4A",
+      "B4J"
+    ],
     "description": "Cross-platform reporting and document-generation engine for B4X with HTML and office exports.",
     "repoUrl": "https://github.com/pyhoon/Repot",
     "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-report-engine.172472/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "ThemeColorChange-B4A",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "B4A example that changes the app theme colors at runtime.",
+    "repoUrl": "https://github.com/pyhoon/ThemeColorChange-B4A",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "timedialogview-b4a",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Using B4X XUI View (cross platform library) to create Time picker dialog (Android)",
+    "repoUrl": "https://github.com/pyhoon/timedialogview-b4a",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "timedialogview-b4i",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4i"
+    ],
+    "description": "Using B4X XUI View (cross platform library) to create Time picker dialog (iOS)",
+    "repoUrl": "https://github.com/pyhoon/timedialogview-b4i",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "timedialogview-b4j",
+    "category": "UI & Reporting",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Using B4X XUI View (cross platform library) to create Time picker dialog (Windows/Linux/MacOSX Desktop)",
+    "repoUrl": "https://github.com/pyhoon/timedialogview-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "BarcodeGenerator-B4X",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "[B4X] BarcodeGenerator - Cross platform barcode generator",
+    "repoUrl": "https://github.com/pyhoon/BarcodeGenerator-B4X",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "console-read-input-b4j",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "A non-ui console app that accept user's input",
+    "repoUrl": "https://github.com/pyhoon/console-read-input-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Encryption-B4X",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4X Base64 and Encryption library by agraham",
+    "repoUrl": "https://github.com/pyhoon/Encryption-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/base64-and-encryption-library.6839/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Faker-B4X",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Fake data generator library for B4X.",
+    "repoUrl": "https://github.com/pyhoon/Faker-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-faker.167686/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "ImageScaler-b4j",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "A B4J wrapper for ImgScalr (https://github.com/rkalla/imgscalr)",
+    "repoUrl": "https://github.com/pyhoon/ImageScaler-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jsonwebtoken-b4j",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Implement JSON Web Token (JWT) to B4J server",
+    "repoUrl": "https://github.com/pyhoon/jsonwebtoken-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/json-web-token.142125/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "lhdn-einvoice-b4j",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4X JSON parser used by the LHDN e-Invoice client.",
+    "repoUrl": "https://github.com/pyhoon/lhdn-einvoice-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Localizator-B4XPages-B4X",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Example of using Localizator for localization in B4XPages.",
+    "repoUrl": "https://github.com/pyhoon/Localizator-B4XPages-B4X",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "mcp-http-client-b4j",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Model Context Protocol (MCP) HTTP client for B4J.",
+    "repoUrl": "https://github.com/pyhoon/mcp-http-client-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniCSS-B4X",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Lightweight CSS generator library for B4A, B4i, and B4J.",
+    "repoUrl": "https://github.com/pyhoon/MiniCSS-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-web-minicss.170299/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniHtml-B4X",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Generate HTML from B4X code",
+    "repoUrl": "https://github.com/pyhoon/MiniHtml-B4X",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniHtml2-B4X",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "MiniHTML v2 library for building HTML from B4X.",
+    "repoUrl": "https://github.com/pyhoon/MiniHtml2-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-web-minihtml2.170180/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniHTML3",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Lightweight fluent HTML builder and templating helper for B4J, B4A, and B4i.",
+    "repoUrl": "https://github.com/pyhoon/MiniHTML3",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-minihtml3.171326/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniHTML4",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Latest MiniHTML library for building HTML from B4X.",
+    "repoUrl": "https://github.com/pyhoon/MiniHTML4",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-minihtml4.172058/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniJS-B4X",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Generate JS from B4X code",
+    "repoUrl": "https://github.com/pyhoon/MiniJS-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-web-minijs.169204/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MinimaListUtils-B4X",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "A utility class to manipulate a simple List of Map to do basic CRUD.",
+    "repoUrl": "https://github.com/pyhoon/MinimaListUtils-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-minimalistutils.155724/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "pakai-lanyard",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Auth extension for Pakai Server v6",
+    "repoUrl": "https://github.com/pyhoon/pakai-lanyard",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-pakai-lanyard.170932/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "pakai-vest",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "CRUD and Forms extension for Pakai Server v6",
+    "repoUrl": "https://github.com/pyhoon/pakai-vest",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "pakai-watch",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Rate Limiter extension for Pakai Server v6 or B4J server apps",
+    "repoUrl": "https://github.com/pyhoon/pakai-watch",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-pakai-watch.171438/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "qrcode-with-logo-b4a",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "B4A example that generates QR codes with a centered logo.",
+    "repoUrl": "https://github.com/pyhoon/qrcode-with-logo-b4a",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "senangPayClient1",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "senangPay payment gateway client for B4X.",
+    "repoUrl": "https://github.com/pyhoon/senangPayClient1",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "share-text-wechat-b4a",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Share Text to WeChat Messenger",
+    "repoUrl": "https://github.com/pyhoon/share-text-wechat-b4a",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "velocity-b4x",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A",
+      "B4J"
+    ],
+    "description": "A wrap of Apache Velocity Engine library for B4A and B4J (b4xlib)",
+    "repoUrl": "https://github.com/pyhoon/velocity-b4x",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-velocity.148543/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "WebApiUtils-B4J",
+    "category": "Libraries & Components",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "For use in Pakai Server v4+ templates",
+    "repoUrl": "https://github.com/pyhoon/WebApiUtils-B4J",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-webapiutils-v5.167012/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "automate-build-installer",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "CLI"
+    ],
+    "description": "Automate process of building standalone package installer from b4j project and modify the exe using resource hacker",
+    "repoUrl": "https://github.com/pyhoon/automate-build-installer",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/script-automate-compiling-packaging-resource-hacker-and-innosetup.171941/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4A-Bridge-Reskinned",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Reskinned UI of the open sourced B4A Bridge",
+    "repoUrl": "https://github.com/pyhoon/B4A-Bridge-Reskinned",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "b4a-wine-installer",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "CLI"
+    ],
+    "description": "Shell installer for running B4A under Wine on Linux.",
+    "repoUrl": "https://github.com/pyhoon/b4a-wine-installer",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/linux-b4a-wine-installer.171111/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4AEmulator-Config",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Sample config file for B4A Emulator",
+    "repoUrl": "https://github.com/pyhoon/B4AEmulator-Config",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4J-App-to-Debian-Linux-Package",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J App to Debian Linux Package",
+    "repoUrl": "https://github.com/pyhoon/B4J-App-to-Debian-Linux-Package",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "b4j-wine-installer",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "CLI"
+    ],
+    "description": "Shell installer for running B4J under Wine on Linux.",
+    "repoUrl": "https://github.com/pyhoon/b4j-wine-installer",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/linux-b4j-wine-installer.171071/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4X-Project-Cleaner",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Utility that removes build artifacts and temporary files from B4X projects.",
+    "repoUrl": "https://github.com/pyhoon/B4X-Project-Cleaner",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "b4x-project-github-files",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "GitHub workflow and configuration files for B4X projects.",
+    "repoUrl": "https://github.com/pyhoon/b4x-project-github-files",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "b4x-wine-installer",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "CLI"
+    ],
+    "description": "Combined B4A and B4J Wine installer for Linux.",
+    "repoUrl": "https://github.com/pyhoon/b4x-wine-installer",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/linux-b4x-wine-installer.171136/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Collection-of-Macro-and-CustomBuildAction",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Collection of #Macro and #CustomBuildAction",
+    "repoUrl": "https://github.com/pyhoon/Collection-of-Macro-and-CustomBuildAction",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/collection-of-macro-and-custombuildaction.168732/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Convert-B4X-Excluded-Class",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "CLI"
+    ],
+    "description": "Convert Class.bas to Class.b4x_excluded for B4XLib and B4XTemplate",
+    "repoUrl": "https://github.com/pyhoon/Convert-B4X-Excluded-Class",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/script-convert-bas-to-b4x_excluded.171127/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Convert-B4X-Snippets-Class",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "CLI"
+    ],
+    "description": "Convert Class.bas to Class.txt",
+    "repoUrl": "https://github.com/pyhoon/Convert-B4X-Snippets-Class",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/script-convert-class-bas-to-class-txt-as-code-snippet.171325/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "escpos-designer-b4x",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Design the receipt for printing with ESC/POS compatible thermal printer",
+    "repoUrl": "https://github.com/pyhoon/escpos-designer-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "GetB4XLibVersion",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Utility that reads the version number from a .b4xlib manifest.",
+    "repoUrl": "https://github.com/pyhoon/GetB4XLibVersion",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "libget-b4j",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "a tool where you can use to download the missing libraries for B4A or B4J projects",
+    "repoUrl": "https://github.com/pyhoon/libget-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/tool-additional-libraries-downloader.166880/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "localizator-file-converter-b4j",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Converts Localizator translation files between formats.",
+    "repoUrl": "https://github.com/pyhoon/localizator-file-converter-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "manifest-writer",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Update manifest.txt for b4xlib",
+    "repoUrl": "https://github.com/pyhoon/manifest-writer",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniHtml-Code-Generator",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Convert html text into MiniHtml v2 code (B4X)",
+    "repoUrl": "https://github.com/pyhoon/MiniHtml-Code-Generator",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/tool-minihtml2-code-generator.170204/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "playstore-uploader",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A",
+      "B4J"
+    ],
+    "description": "Upload B4A AAB to Google Playstore",
+    "repoUrl": "https://github.com/pyhoon/playstore-uploader",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/upload-b4a-android-app-bundle-to-the-google-play-store-with-a-single-click-untested.172328/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "rename-result.jar-b4j",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Rename result.jar in B4J IDE using #Macro or #CustomBuildAction",
+    "repoUrl": "https://github.com/pyhoon/rename-result.jar-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "resget-b4j",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "A tool where you can use to download the resources inside Objects directory for B4J projects.",
+    "repoUrl": "https://github.com/pyhoon/resget-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "SendingTool2-b4j",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Sending Firebase Push Notification Message to B4A or B4i mobile apps using HTTP v1",
+    "repoUrl": "https://github.com/pyhoon/SendingTool2-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "simple-html-editor-b4j",
+    "category": "Tools & Utilities",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Desktop app to generate and edit html file with drag and drop capabilities",
+    "repoUrl": "https://github.com/pyhoon/simple-html-editor-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "ab4xdashboard-b4x",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "a b4x dashboard project template for general use",
+    "repoUrl": "https://github.com/pyhoon/ab4xdashboard-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4X-Library-Template",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Template for starting a B4X class library project",
+    "repoUrl": "https://github.com/pyhoon/B4X-Library-Template",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-b4x-library.170285/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "b4xpages-2pages",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4XPages template with 2 pages",
+    "repoUrl": "https://github.com/pyhoon/b4xpages-2pages",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "b4xpages-for-github",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4XPages app template prepared for GitHub-hosted projects.",
+    "repoUrl": "https://github.com/pyhoon/b4xpages-for-github",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4XPages-Template",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4XPages Template with OpenCode Skills",
+    "repoUrl": "https://github.com/pyhoon/B4XPages-Template",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "dashboard-b4j",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "An example of using ab4xdashboard project template",
+    "repoUrl": "https://github.com/pyhoon/dashboard-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "EndsMeet-Server",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "EndsMeet Server B4J Project Template",
+    "repoUrl": "https://github.com/pyhoon/EndsMeet-Server",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-endsmeet-server.158071/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jrdc2-client-template-b4x",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Easily create a new JRDC2 client from B4X IDE (B4A, B4i, B4J)",
+    "repoUrl": "https://github.com/pyhoon/jrdc2-client-template-b4x",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-jrdc-client-template-b4j-b4a-b4i.147543/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jrdc2-server-authentication-b4j",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Simple jrdc2 server authentication example with user name and password",
+    "repoUrl": "https://github.com/pyhoon/jrdc2-server-authentication-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/jrdc2-server-authentication-console-client.162928/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jrdc2-server-template-b4j",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Easily create a new JRDC2 server from B4J IDE",
+    "repoUrl": "https://github.com/pyhoon/jrdc2-server-template-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-jrdc2-server.165712/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jrdc2-with-session-b4j",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "jRDC2 server with session-based authentication.",
+    "repoUrl": "https://github.com/pyhoon/jrdc2-with-session-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jrdc3-client-template",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "jRDC3 Client Template for B4X",
+    "repoUrl": "https://github.com/pyhoon/jrdc3-client-template",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-b4x-jrdc3-client-b4a-b4i-b4j.171360/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "jrdc3-server-template",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Easily create a new JRDC3 server from B4J IDE",
+    "repoUrl": "https://github.com/pyhoon/jrdc3-server-template",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-jrdc3-server.171350/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MiniSite",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Minimal website project built with B4X and MiniHTML3.",
+    "repoUrl": "https://github.com/pyhoon/MiniSite",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "pakai-casual-b4j",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "basic web application template derived from Pakai Server",
+    "repoUrl": "https://github.com/pyhoon/pakai-casual-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-web-pakai-casual.170975/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "pakai-client-b4x",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4X XUI App for Pakai Server",
+    "repoUrl": "https://github.com/pyhoon/pakai-client-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "pakai-tabler",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Pakai Server template using the Tabler admin dashboard UI.",
+    "repoUrl": "https://github.com/pyhoon/pakai-tabler",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "pakai-tailadmin",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Pakai Server template using the TailAdmin dashboard UI.",
+    "repoUrl": "https://github.com/pyhoon/pakai-tailadmin",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/pakai-server-tailadmin-tailwind-css-admin-dashboard.170412/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "register-user-b4a",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Complete Android user authentication template (Register, Login, View Members, Password Reset).",
+    "repoUrl": "https://github.com/pyhoon/register-user-b4a",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "senangPayServer1",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "senangPay payment gateway server example.",
+    "repoUrl": "https://github.com/pyhoon/senangPayServer1",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "user-login-b4x",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Client app for jAPI using B4XPages (B4A, B4i and B4J)",
+    "repoUrl": "https://github.com/pyhoon/user-login-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "user-login-client-b4x",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4XPages template for creating native clients connecting to User Login Server",
+    "repoUrl": "https://github.com/pyhoon/user-login-client-b4x",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-user-login-client-b4x.161914/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "web-api-client-b4x",
+    "category": "Templates & Boilerplates",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Web API Client (native) for Android, iOS, Windows, Linux, macOS",
+    "repoUrl": "https://github.com/pyhoon/web-api-client-b4x",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-b4x-web-api-client.160684/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "1-digit-7-segment-led-b4r",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4R"
+    ],
+    "description": "B4R example that drives a 1-digit 7-segment LED display.",
+    "repoUrl": "https://github.com/pyhoon/1-digit-7-segment-led-b4r",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "aco-b4i",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4i"
+    ],
+    "description": "Companion chat app for B4i with a few simple canned responses.",
+    "repoUrl": "https://github.com/pyhoon/aco-b4i",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4POS-B4X",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Point of Sales for Restaurant developed using B4X",
+    "repoUrl": "https://github.com/pyhoon/B4POS-B4X",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "barcode-scanner-torch-b4x",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A",
+      "B4i"
+    ],
+    "description": "B4XPages barcode reader with torch support.",
+    "repoUrl": "https://github.com/pyhoon/barcode-scanner-torch-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "CCTV-example-B4A",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "B4A example for displaying CCTV camera streams.",
+    "repoUrl": "https://github.com/pyhoon/CCTV-example-B4A",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4j-b4a-cctv-example-updated.168029/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "CCTV-example-B4J",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J example for displaying CCTV camera streams.",
+    "repoUrl": "https://github.com/pyhoon/CCTV-example-B4J",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4j-b4a-cctv-example-updated.168029/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "customer-support-ticketing-b4j",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Customer Support Ticketing System built with B4J as backend",
+    "repoUrl": "https://github.com/pyhoon/customer-support-ticketing-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Cyberpunk2077",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Cyberpunk-themed B4X UI demo.",
+    "repoUrl": "https://github.com/pyhoon/Cyberpunk2077",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Dual-Screen-MQTT-B4X",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "An example of sending data from device A and display on device B screen using MQTT protocol",
+    "repoUrl": "https://github.com/pyhoon/Dual-Screen-MQTT-B4X",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/dual-screen-using-mqtt.167508/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Dual-Screen-UDP-B4A",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "An example of sending data from device A and display on device B screen using UDP Socket protocol",
+    "repoUrl": "https://github.com/pyhoon/Dual-Screen-UDP-B4A",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/dual-screen-using-udp.167509/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "empress-b4j",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "CMS created using Pakai Server v6",
+    "repoUrl": "https://github.com/pyhoon/empress-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-empress-cms.169378/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "EndsMeet-Htmx-ChartJs-B4J",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "EndsMeet demo using HTMX and Chart.js.",
+    "repoUrl": "https://github.com/pyhoon/EndsMeet-Htmx-ChartJs-B4J",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "falling-sand-game-b4x",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Conversion of B4X cross platform project to B4XPages project of the Falling Sand game",
+    "repoUrl": "https://github.com/pyhoon/falling-sand-game-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Floor-Plan-B4A",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Draw floor plan and save as image. Include functions to undo and redo.",
+    "repoUrl": "https://github.com/pyhoon/Floor-Plan-B4A",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "FreeMarker-Htmx-B4J",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "B4J example combining FreeMarker templates with HTMX.",
+    "repoUrl": "https://github.com/pyhoon/FreeMarker-Htmx-B4J",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Gemini_UI",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Simple App to call Gemini AI using REST in B4J",
+    "repoUrl": "https://github.com/pyhoon/Gemini_UI",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "htmx-b4x",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Demonstrate how to generate HTML using HTMX, Bootstrap v5 and MiniHTML library of B4X programming language",
+    "repoUrl": "https://github.com/pyhoon/htmx-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Inventory-System",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Inventory system created using Pakai Casual template",
+    "repoUrl": "https://github.com/pyhoon/Inventory-System",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/project-template-web-pakai-casual.170975/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "minicms",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "CMS and website builder powered by B4X and MiniHTML3.",
+    "repoUrl": "https://github.com/pyhoon/minicms",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "multi-select-b4x",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "B4X app using SQLite with multiple select checkboxes for bulk delete items (based on MiniORM template)",
+    "repoUrl": "https://github.com/pyhoon/multi-select-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "MySteps",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Steps Counter written in B4A",
+    "repoUrl": "https://github.com/pyhoon/MySteps",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/mysteps-step-counter-app.172093/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Pakai-Blog",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Create a Blog using Pakai framework v6",
+    "repoUrl": "https://github.com/pyhoon/Pakai-Blog",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/pakai-creating-a-blog.169296/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Pakai-v6-MiniTeller",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Pakai Server with Web API support",
+    "repoUrl": "https://github.com/pyhoon/Pakai-v6-MiniTeller",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Poke-Dex-b4x",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Pokemon Finder App in B4X (Android, iOS, Desktop)",
+    "repoUrl": "https://github.com/pyhoon/Poke-Dex-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "poll-b4a",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "First App for Android Development Online Class",
+    "repoUrl": "https://github.com/pyhoon/poll-b4a",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "quiz-client-b4j",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Client app (desktop) for jQuiz API server",
+    "repoUrl": "https://github.com/pyhoon/quiz-client-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "shao-b4j",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "A micro blogging site built with B4X",
+    "repoUrl": "https://github.com/pyhoon/shao-b4j",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "simple-htmx-project-b4j",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Simple HTMX Project based on https://github.com/gitdagray/simple-htmx-project",
+    "repoUrl": "https://github.com/pyhoon/simple-htmx-project-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-simple-htmx-project.167682/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "todo-b4a",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "A nice Todo List Android app created using B4A",
+    "repoUrl": "https://github.com/pyhoon/todo-b4a",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "todo-b4i",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4i"
+    ],
+    "description": "A nice Todo List iOS app created using B4i",
+    "repoUrl": "https://github.com/pyhoon/todo-b4i",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "traffic-light-7-segment-b4r",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4R"
+    ],
+    "description": "B4R traffic-light example using 7-segment displays.",
+    "repoUrl": "https://github.com/pyhoon/traffic-light-7-segment-b4r",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "trafficlight-b4r",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4R"
+    ],
+    "description": "Traffic Light LEDs controlled by Arduino UNO",
+    "repoUrl": "https://github.com/pyhoon/trafficlight-b4r",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "update-apk-b4a",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "An example of updating your B4A android app from apk file",
+    "repoUrl": "https://github.com/pyhoon/update-apk-b4a",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "velocity-example-b4j",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "An example of using B4J JavaObject to work with Apache Velocity Engine",
+    "repoUrl": "https://github.com/pyhoon/velocity-example-b4j",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/velocity-template-language-vtl.148503/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "WebViewExtras2Scraping-B4A",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Example of Web Scraping using WebViewExtras2",
+    "repoUrl": "https://github.com/pyhoon/WebViewExtras2Scraping-B4A",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "WebViewSharePDF-B4A",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Create a PDF file from the bitmap taken from WebView snapshot and share to WhatsApp",
+    "repoUrl": "https://github.com/pyhoon/WebViewSharePDF-B4A",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "WebViewVideoScreenshot-B4A",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Capture Screenshot from Video inside Webview using WebViewExtra2 library",
+    "repoUrl": "https://github.com/pyhoon/WebViewVideoScreenshot-B4A",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "XUI-Views-Example-B4X",
+    "category": "Apps & Examples",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "XUI Views Example (B4XPages)",
+    "repoUrl": "https://github.com/pyhoon/XUI-Views-Example-B4X",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "AlpineJs",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Learning AlpineJs, TailwindCSS, PenguinUI using MiniHTML",
+    "repoUrl": "https://github.com/pyhoon/AlpineJs",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "android-development-online-class",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Beginner Android App Development Online  Class - PowerPoint Slides",
+    "repoUrl": "https://github.com/pyhoon/android-development-online-class",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "arduino-glossary",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4R"
+    ],
+    "description": "A (not exhaustive) list of terms use in learning electronic development with Arduino, ESP8266 and B4R",
+    "repoUrl": "https://github.com/pyhoon/arduino-glossary",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "B4X-Documentation-Chinese",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "Simplified Chinese documentation and guides for B4X developers.",
+    "repoUrl": "https://github.com/pyhoon/B4X-Documentation-Chinese",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-%E4%B8%AD%E6%96%87%E6%8C%87%E5%8D%97%E6%9B%B4%E6%96%B0-b4x-guides-in-chinese-updates.134934/",
+    "cta": "View Repo"
+  },
+  {
+    "name": "b4x-in-3-minutes",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "The PowerPoint slides to produce video on YouTube https://youtu.be/i6XS96xCnxI?si=J7vZ2ubHUw4H3aRR",
+    "repoUrl": "https://github.com/pyhoon/b4x-in-3-minutes",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "example-jsp",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "Java"
+    ],
+    "description": "Learning JSP from https://examples.javacodegeeks.com/enterprise-java/jsp/jsp-tutorial-beginners/",
+    "repoUrl": "https://github.com/pyhoon/example-jsp",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "my-first-blog-django-python",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "Python"
+    ],
+    "description": "Learn Django and Python to build a blog from https://tutorial.djangogirls.org/",
+    "repoUrl": "https://github.com/pyhoon/my-first-blog-django-python",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "project-templates-b4x",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4X"
+    ],
+    "description": "List of B4X IDEs project templates",
+    "repoUrl": "https://github.com/pyhoon/project-templates-b4x",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "Tips-or-Tricks-for-using-Android-Emulator",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4A"
+    ],
+    "description": "Tips or Tricks for using Android Emulator",
+    "repoUrl": "https://github.com/pyhoon/Tips-or-Tricks-for-using-Android-Emulator",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "web-api-server-tutorial",
+    "category": "Learning & Resources",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "B4J"
+    ],
+    "description": "Tutorial for Web API Server",
+    "repoUrl": "https://github.com/pyhoon/web-api-server-tutorial",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "firebase-vbnet",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB.NET"
+    ],
+    "description": "Firebase push notification send to topic (VB.NET)",
+    "repoUrl": "https://github.com/pyhoon/firebase-vbnet",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "mealsdb-reactjs-copilot",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "Web"
+    ],
+    "description": "React and Vite starter template for a meals database app.",
+    "repoUrl": "https://github.com/pyhoon/mealsdb-reactjs-copilot",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "music-player-wpf-vbnet",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB.NET"
+    ],
+    "description": "Music Player using WPF written in VB.Net",
+    "repoUrl": "https://github.com/pyhoon/music-player-wpf-vbnet",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "omelette-vb6",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB6"
+    ],
+    "description": "Database Application Framework (VB6)",
+    "repoUrl": "https://github.com/pyhoon/omelette-vb6",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "register-user-php",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "PHP"
+    ],
+    "description": "Web service connect to MySQL database and return JSON API for Register User B4A Android App",
+    "repoUrl": "https://github.com/pyhoon/register-user-php",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "star-hotel-vb6",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB6"
+    ],
+    "description": "Hotel Room Reservation System",
+    "repoUrl": "https://github.com/pyhoon/star-hotel-vb6",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "text-to-speech-vb6",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB6"
+    ],
+    "description": "Text To Speech Application using VB6 and Microsoft Speech API (SAPI)",
+    "repoUrl": "https://github.com/pyhoon/text-to-speech-vb6",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "vbadmin-vb6",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "VB6"
+    ],
+    "description": "Admin Dashboard Panel (VB6)",
+    "repoUrl": "https://github.com/pyhoon/vbadmin-vb6",
+    "forumUrl": "",
+    "cta": "View Repo"
+  },
+  {
+    "name": "vue3-crud",
+    "category": "Legacy & Non-B4X",
+    "tier": "Open Source",
+    "price": "Free",
+    "platforms": [
+      "Web"
+    ],
+    "description": "CRUD example with Vue3 as frontend and B4X as backend",
+    "repoUrl": "https://github.com/pyhoon/vue3-crud",
+    "forumUrl": "https://www.b4x.com/android/forum/threads/web-web-api-tutorial-getting-started.147966/#post-938182",
     "cta": "View Repo"
   },
   {
@@ -70,40 +2276,22 @@
     "category": "Starter Kits & Commercial",
     "tier": "Starter Kit",
     "price": "$15",
-    "platforms": ["B4J"],
+    "platforms": [
+      "B4J"
+    ],
     "description": "Local-first Kanban board for B4J with SQLite storage, a reusable .b4xlib, and a desktop starter project.",
     "repoUrl": "https://www.b4x.com/android/forum/threads/for-sale-chocobun-v0-2-0-%E2%80%94-b4j-kanban-library-starter-project.172777/",
     "forumUrl": "",
     "cta": "Get Starter Kit"
   },
   {
-    "name": "lhdn-einvoice-api-client-b4x",
-    "category": "Starter Kits & Commercial",
-    "tier": "Open Source",
-    "price": "Free",
-    "platforms": ["B4A", "B4i", "B4J"],
-    "description": "LHDN Malaysia MyInvois e-Invoice API client implementation across mobile and desktop.",
-    "repoUrl": "https://github.com/pyhoon/lhdn-einvoice-api-client-b4x",
-    "forumUrl": "https://www.b4x.com/android/forum/threads/b4x-malaysian-e-invoice-api-client.162649/",
-    "cta": "View Repo"
-  },
-  {
-    "name": "register-user-b4a",
-    "category": "Starter Kits & Commercial",
-    "tier": "Open Source",
-    "price": "Free",
-    "platforms": ["B4A"],
-    "description": "Complete Android user authentication template (Register, Login, View Members, Password Reset).",
-    "repoUrl": "https://github.com/pyhoon/register-user-b4a",
-    "forumUrl": "",
-    "cta": "View Repo"
-  },
-  {
     "name": "MyDonePOS",
     "category": "Starter Kits & Commercial",
     "tier": "Commercial",
     "price": "Commercial",
-    "platforms": ["B4J"],
+    "platforms": [
+      "B4J"
+    ],
     "description": "Point-of-Sale (POS) software for Windows and Linux built with B4X.",
     "repoUrl": "https://mydonepos.com",
     "forumUrl": "",

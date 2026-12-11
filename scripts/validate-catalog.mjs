@@ -8,9 +8,29 @@ const allowedCategories = new Set([
   "Frameworks & Servers",
   "Database & ORM",
   "UI & Reporting",
+  "Libraries & Components",
+  "Tools & Utilities",
+  "Templates & Boilerplates",
+  "Apps & Examples",
+  "Learning & Resources",
+  "Legacy & Non-B4X",
   "Starter Kits & Commercial",
 ]);
-const allowedPlatforms = new Set(["B4A", "B4i", "B4J", "B4X"]);
+const allowedPlatforms = new Set([
+  "B4A",
+  "B4i",
+  "B4J",
+  "B4R",
+  "B4X",
+  "VB6",
+  "VB.NET",
+  "PHP",
+  "Python",
+  "Java",
+  "Web",
+  "CLI",
+  "Other",
+]);
 const requiredStringFields = ["name", "category", "description", "repoUrl", "cta"];
 const placeholderHosts = new Set([
   "github.com",

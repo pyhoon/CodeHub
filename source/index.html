@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CodeHub — B4X Libraries & Starter Kits by Aeric</title>
+  <title>CodeHub — Libraries, Frameworks & Starter Kits by Aeric</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 </head>
@@ -16,7 +16,7 @@
         <span class="text-2xl">📦</span>
         <div>
           <h1 class="text-xl font-bold text-slate-900 tracking-tight">CodeHub</h1>
-          <p class="text-xs text-slate-500">B4X Libraries, Frameworks & Starter Kits by <a href="https://github.com/pyhoon" target="_blank" class="text-blue-600 hover:underline font-medium">Poon Yip Hoon (Aeric)</a></p>
+          <p class="text-xs text-slate-500">Libraries, frameworks, UI components & starter kits by <a href="https://github.com/pyhoon" target="_blank" class="text-blue-600 hover:underline font-medium">Poon Yip Hoon (Aeric)</a></p>
         </div>
       </div>
       <div class="flex items-center gap-3">
@@ -40,7 +40,7 @@
             @click="selectedCategory = cat"
             :class="selectedCategory === cat ? 'bg-blue-600 text-white shadow-sm' : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200'"
             class="px-3.5 py-1.5 rounded-full text-sm font-medium transition"
-            x-text="cat">
+            x-text="cat + ' (' + (categoryCounts[cat] || 0) + ')'">
           </button>
         </template>
       </div>
@@ -50,7 +50,7 @@
         <input
           type="text"
           x-model="search"
-          placeholder="Search libraries, B4J, ORM..."
+          placeholder="Search libraries, frameworks, tools..."
           class="w-full pl-9 pr-4 py-2 bg-white border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
         <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
@@ -61,15 +61,22 @@
     <!-- Platform Quick-Filter -->
     <div class="flex items-center gap-2 mb-6 text-xs">
       <span class="text-slate-500 font-medium">Platform:</span>
-      <template x-for="plat in ['All', 'B4A', 'B4i', 'B4J', 'B4X']" :key="plat">
+      <template x-for="plat in platformFilters" :key="plat">
         <button
           @click="selectedPlatform = plat"
           :class="selectedPlatform === plat ? 'bg-slate-800 text-white' : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-100'"
-          class="px-2.5 py-1 rounded font-mono font-semibold transition"
-          x-text="plat">
+          class="px-2.5 py-1 rounded font-mono font-semibold transition">
+          <span x-text="plat"></span>
+          <span class="opacity-60" x-text="'(' + (platformCounts[plat] || 0) + ')'"></span>
         </button>
       </template>
     </div>
+
+    <!-- Result Count -->
+    <p class="text-xs text-slate-500 mb-4" x-show="!loading">
+      Showing <span class="font-semibold text-slate-700" x-text="filteredProjects.length"></span>
+      of <span class="font-semibold text-slate-700" x-text="projects.length"></span> projects
+    </p>
 
     <!-- Loading State -->
     <div x-show="loading" class="text-center py-16 text-slate-500 text-sm">
@@ -140,7 +147,20 @@
         search: '',
         selectedCategory: 'All',
         selectedPlatform: 'All',
-        categories: ['All', 'Frameworks & Servers', 'Database & ORM', 'UI & Reporting', 'Starter Kits & Commercial'],
+        categories: [
+          'All',
+          'Frameworks & Servers',
+          'Database & ORM',
+          'UI & Reporting',
+          'Libraries & Components',
+          'Tools & Utilities',
+          'Templates & Boilerplates',
+          'Apps & Examples',
+          'Learning & Resources',
+          'Legacy & Non-B4X',
+          'Starter Kits & Commercial'
+        ],
+        platformFilters: ['All', 'B4A', 'B4i', 'B4J', 'B4R', 'B4X', 'VB6', 'VB.NET', 'PHP', 'Python', 'Java', 'Web', 'CLI'],
         projects: [],
         async loadProjects() {
           try {
@@ -151,6 +171,22 @@
           } finally {
             this.loading = false;
           }
+        },
+        get categoryCounts() {
+          const counts = { All: this.projects.length };
+          for (const p of this.projects) {
+            counts[p.category] = (counts[p.category] || 0) + 1;
+          }
+          return counts;
+        },
+        get platformCounts() {
+          const counts = { All: this.projects.length };
+          for (const p of this.projects) {
+            for (const pl of p.platforms) {
+              counts[pl] = (counts[pl] || 0) + 1;
+            }
+          }
+          return counts;
         },
         get filteredProjects() {
           return this.projects.filter(p => {
