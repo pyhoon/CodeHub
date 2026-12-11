@@ -496,7 +496,7 @@
     "category": "Apps & Examples",
     "tier": "Proprietary",
     "price": "Internal use",
-    "platforms": ["B4J"],
+    "platforms": ["B4J", "PHP"],
     "description": "Keep My Notes web app and API.",
     "repoUrl": "https://play.google.com/store/apps/details?id=my.computerise.keepmynotes",
     "forumUrl": "https://www.b4x.com/android/forum/threads/keep-my-notes.58085/",
