@@ -20,6 +20,7 @@ const allowedCategories = new Set([
   "Apps & Examples",
   "Learning & Resources",
   "Legacy & Non-B4X",
+  "Freelance",
   "Starter Kits & Commercial",
 ]);
 const allowedPlatforms = new Set([
@@ -43,6 +44,7 @@ const allowedTiers = new Set([
   "Starter Kit",
   "Commercial",
   "Experimental",
+  "Proprietary",
 ]);
 const placeholderHosts = new Set([
   "github.com",

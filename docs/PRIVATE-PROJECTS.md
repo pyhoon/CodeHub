@@ -51,7 +51,7 @@ The file is a JSON array. Start from `[]` and add objects:
 | `private` | Recommended | Set `true` for entries without a public repo link. |
 | `repoUrl` | No | Public product/contact page. Leave `""` or omit for "Private — on request". |
 | `forumUrl` | No | B4X forum thread, if any. Leave `""` or omit. |
-| `tier` | No | One of `Open Source`, `Starter Kit`, `Commercial`, `Experimental`. |
+| `tier` | No | One of `Open Source`, `Starter Kit`, `Commercial`, `Experimental`, `Proprietary`. |
 | `price` | No | e.g. `Free`, `Commercial`, `Internal use`, `$15`. Omit to show a **Private** badge. |
 
 ### Categories
@@ -65,6 +65,7 @@ The file is a JSON array. Start from `[]` and add objects:
 - `Apps & Examples`
 - `Learning & Resources`
 - `Legacy & Non-B4X`
+- `Freelance`
 - `Starter Kits & Commercial`
 
 ### Platforms
@@ -79,6 +80,7 @@ The file is a JSON array. Start from `[]` and add objects:
   **Private — on request** and a small **Private** badge.
 - With no `price`: the price badge shows **Private**.
 - With `"tier": "Experimental"`: the card also shows an **Experimental** badge.
+- With `"tier": "Proprietary"`: the card also shows a **Proprietary** badge.
 
 ## Steps to add or edit
 
@@ -117,9 +119,8 @@ The file is a JSON array. Start from `[]` and add objects:
 
 - The scanner only manages `source/projects.json`; it never edits
   `source/private-projects.json`.
-- `MyDonePOS`, `ChocoBun`, `mydonepos-appliance`, `minipos-b4x`, and
-  `LanyardMCP` are maintained here as private-source projects, with their
-  public website/store links kept as action links where available.
+- Commercial, freelance, and experimental private projects are maintained here,
+  with their public website/store links kept as action links where available.
 - Removing an entry is just deleting its object from the array.
 - If you add a public product page later, put it in `repoUrl` and change `cta`
   (for example `Visit Site`); the "Private — on request" text disappears.

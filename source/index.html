@@ -98,6 +98,9 @@
                 <template x-if="item.tier === 'Experimental'">
                   <span class="text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded bg-violet-100 text-violet-700">Experimental</span>
                 </template>
+                <template x-if="item.tier === 'Proprietary'">
+                  <span class="text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded bg-amber-100 text-amber-800">Proprietary</span>
+                </template>
               </div>
               <span
                 :class="item.price === 'Free' ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-800 border-amber-200'"
@@ -171,6 +174,7 @@
           'Apps & Examples',
           'Learning & Resources',
           'Legacy & Non-B4X',
+          'Freelance',
           'Starter Kits & Commercial'
         ],
         platformFilters: ['All', 'B4A', 'B4i', 'B4J', 'B4R', 'B4X', 'VB6', 'VB.NET', 'PHP', 'Python', 'Java', 'Web', 'CLI'],
